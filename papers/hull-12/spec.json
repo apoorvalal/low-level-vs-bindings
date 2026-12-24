@@ -1,0 +1,21 @@
+{
+  "id": "hull-12",
+  "title": "The Rise and Fall of Local Elections in China",
+  "doi": "10.1257/aer.20181249",
+  "authors": "Martinez-Bravo et al.",
+  "year": 2022,
+  "term": "post first election",
+  "spec": "S12-P001 · LOCAL-ELECTIONS-T5-C3-LAND-EXPROPRIATION",
+  "formula": "Land expropriation ~ post first election | village + province × year",
+  "n": 4340,
+  "source_n": 4340,
+  "reference": -0.0080797665670078,
+  "source": "Main-text Equation (1), Table 5 column 3, panel E; Hull archive S12-P001",
+  "notes": "",
+  "target": "-0.008",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

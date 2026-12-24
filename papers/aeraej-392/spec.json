@@ -1,0 +1,38 @@
+{
+  "id": "aeraej-392",
+  "n": 1237,
+  "term": "PowerCapital",
+  "reference": 0.226655591910149,
+  "columns": [
+    "PowerCapital",
+    "logComAvgInc",
+    "logComPop",
+    "ComZone::2",
+    "ComZone::3",
+    "ComZone::4",
+    "ComZone::5",
+    "Year::2004",
+    "Year::2006",
+    "Year::2008"
+  ],
+  "effects": [
+    "ComID"
+  ],
+  "weighted": false,
+  "title": "One Mandarin Benefits the Whole Clan: Hometown Favoritism in an Authoritarian Regime",
+  "authors": "Quoc-Anh Do; Kieu-Trang Nguyen; Anh N. Tran",
+  "doi": "10.1257/app.20130472",
+  "year": 2017,
+  "formula": "Infras3yr ~ PowerCapital + logComAvgInc + logComPop + i(ComZone) + i(Year) | ComID",
+  "spec": "Table 2 · t2_c1",
+  "target": "0.227",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-392, Table 2 · t2_c1; archived headline value.",
+  "notes": "",
+  "source_n": 1237,
+  "target_n": 1237,
+  "group": "AER / AEJ",
+  "slopes": 10,
+  "fe": 1,
+  "tol": 0.0005
+}

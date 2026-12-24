@@ -1,0 +1,37 @@
+{
+  "id": "aeraej-35",
+  "n": 1172,
+  "term": "catconvpolicy",
+  "reference": 8.01476783965014,
+  "columns": [
+    "catconvpolicy",
+    "scaprange",
+    "scappolicy",
+    "tauSCL",
+    "catrange",
+    "tauCATL",
+    "lit_urban",
+    "mean"
+  ],
+  "effects": [
+    "city",
+    "year"
+  ],
+  "weighted": true,
+  "title": "Environmental Regulations, Air and Water Pollution, and Infant Mortality in India",
+  "authors": "Michael Greenstone; Rema Hanna",
+  "doi": "10.1257/aer.104.10.3038",
+  "year": 2014,
+  "formula": "e_spm_mean ~ scaprange + scappolicy + tauSCL + tauSCR + catrange + catconvpolicy + tauCATL + tauCATR + lit_urban + mean | city + year",
+  "spec": "Table 3 · t3_c1_cat_spm",
+  "target": "8.01",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-35, Table 3 · t3_c1_cat_spm; archived headline value.",
+  "notes": "",
+  "source_n": 1172,
+  "target_n": 1172,
+  "group": "AER / AEJ",
+  "slopes": 8,
+  "fe": 2,
+  "tol": 0.005
+}

@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-39",
+  "n": 29733,
+  "term": "implantXafter1990",
+  "reference": -0.532841711300866,
+  "columns": [
+    "implantXafter1990"
+  ],
+  "effects": [
+    "id",
+    "year"
+  ],
+  "weighted": false,
+  "title": "When Does Product Liability Risk Chill Innovation? Evidence from Medical Implants",
+  "authors": "Alberto Galasso; Hong Luo",
+  "doi": "10.1257/pol.20190757",
+  "year": 2022,
+  "formula": "patents ~ implantXafter1990 | id + year",
+  "spec": "Table 2 · t2_c1",
+  "target": "-0.533",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-39, Table 2 · t2_c1; archived headline value.",
+  "notes": "",
+  "source_n": 29733,
+  "target_n": 29733,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

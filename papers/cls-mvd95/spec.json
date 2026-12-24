@@ -1,0 +1,21 @@
+{
+  "id": "cls-mvd95",
+  "title": "Workers’ Compensation and Injury Duration: Evidence from a Natural Experiment",
+  "doi": "",
+  "authors": "Bruce D. Meyer; W. Kip Viscusi; David Durbin",
+  "year": 1995,
+  "term": "High earnings × post",
+  "spec": "Table 4, column (7), Kentucky, mean of log duration",
+  "formula": "ldurat ~ afhigh | highearn + afchnge",
+  "n": 5626,
+  "source_n": 5626,
+  "reference": 0.190601200658685,
+  "source": "American Economic Review 85, p. 331, Table 4. https://voices.uchicago.edu/brucemeyer/files/2019/11/MeyerViscusiDurbinAER1995.pdf",
+  "notes": "wooldridge::injury, Kentucky only. The interaction recovers the unadjusted two-by-two difference in differences.",
+  "target": "0.19",
+  "kind": "printed",
+  "group": "Public supplement",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.005
+}

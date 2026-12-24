@@ -1,0 +1,42 @@
+{
+  "id": "aeraej-31",
+  "n": 16470,
+  "term": "or_orshock",
+  "reference": -87.9022823793854,
+  "columns": [
+    "or_orshock",
+    "orshock",
+    "apshock1",
+    "ap_apshock1",
+    "apshock2",
+    "ap_apshock2",
+    "day",
+    "ratepr",
+    "holiday",
+    "season1",
+    "season2",
+    "dayofmonth",
+    "dayofmonth2",
+    "dayofmonth3"
+  ],
+  "effects": [
+    "did"
+  ],
+  "weighted": false,
+  "title": "Corruption Dynamics: The Golden Goose Effect",
+  "authors": "Paul Niehaus; Sandip Sukhtankar",
+  "doi": "10.1257/pol.5.4.230",
+  "year": 2013,
+  "formula": "rateproff ~ orshock + or_orshock + apshock1 + ap_apshock1 + apshock2 + ap_apshock2 + day + ratepr + holiday + season1 + season2 + dayofmonth + dayofmonth2 + dayofmonth3 | did",
+  "spec": "Table 4 (did.tex) · t4_c2",
+  "target": "-87.9",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-31, Table 4 (did.tex) · t4_c2; archived headline value.",
+  "notes": "",
+  "source_n": 16470,
+  "target_n": 16470,
+  "group": "AER / AEJ",
+  "slopes": 14,
+  "fe": 1,
+  "tol": 0.05
+}

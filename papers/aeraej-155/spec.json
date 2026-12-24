@@ -1,0 +1,35 @@
+{
+  "id": "aeraej-155",
+  "n": 2388,
+  "term": "post_M",
+  "reference": 0.12770270200463,
+  "columns": [
+    "post_M",
+    "post_F",
+    "post",
+    "day::2",
+    "day::3",
+    "day::4",
+    "day::5"
+  ],
+  "effects": [
+    "pid"
+  ],
+  "weighted": false,
+  "title": "Demand and Supply of Infrequent Payments as a Commitment Device: Evidence from Kenya",
+  "authors": "Lorenzo Casaburi; Rocco Macchiavello",
+  "doi": "10.1257/aer.20180281",
+  "year": 2019,
+  "formula": "kg_pm ~ post_M + post_F + post + i(day, ref = 1) | pid",
+  "spec": "Table 3 · t3_c2_postM",
+  "target": "0.128",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-155, Table 3 · t3_c2_postM; archived headline value.",
+  "notes": "",
+  "source_n": 2388,
+  "target_n": 2388,
+  "group": "AER / AEJ",
+  "slopes": 7,
+  "fe": 1,
+  "tol": 0.0005
+}

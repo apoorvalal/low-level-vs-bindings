@@ -1,0 +1,21 @@
+{
+  "id": "hull-15",
+  "title": "Retail Pharmacies and Drug Diversion during the Opioid Epidemic",
+  "doi": "10.1257/aer.20210357",
+  "authors": "Janssen and Zhang",
+  "year": 2023,
+  "term": "After",
+  "spec": "S15-P002 · RPD-T3-C9-OXYCONTIN",
+  "formula": "OxyContin units ~ After | pharmacy + date",
+  "n": 355702,
+  "source_n": 5055761,
+  "reference": -14.33888112266459,
+  "source": "Table 3, column 9; Hull archive S15-P002",
+  "notes": "5,055,761 pharmacy records compressed by exact date and treatment histories. Each cell is a weighted outcome mean. This preserves the point coefficient but does not reproduce clustered inference.",
+  "target": "-14.339",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

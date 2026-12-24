@@ -1,0 +1,22 @@
+{
+  "id": "hull-03",
+  "title": "Reply: Do Powerful Politicians Really Cause Corporate Downsizing?",
+  "doi": "10.1086/694203",
+  "authors": "Cohen et al.",
+  "year": 2017,
+  "term": "shock_top1chaironly",
+  "spec": "S03-P001 · PP-REPLY-T1-PA-ALL-CHGEMP",
+  "formula": "chgemploy ~ shock_top1chaironly | firm + year",
+  "n": 166729,
+  "source_n": 166729,
+  "reference": -0.016550193632684673,
+  "source": "Main-text Table 1 panel A, including all firms, column 4; state-shock t-statistic row; Hull archive S03-P001",
+  "notes": "The archive supplies 166,729 usable firm-years versus 166,736 printed. This checks the coefficient, not the reported sample count.",
+  "target": "-0.017",
+  "kind": "printed",
+  "target_n": 166736,
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

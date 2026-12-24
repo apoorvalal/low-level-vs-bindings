@@ -1,0 +1,40 @@
+{
+  "id": "aeraej-451",
+  "n": 4149,
+  "term": "USinfluence",
+  "reference": 0.29333880257889,
+  "columns": [
+    "USinfluence",
+    "RUSinfluence",
+    "ln_per_capita_income",
+    "new_leader_dum",
+    "year_in_office",
+    "cgv_democracy",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5"
+  ],
+  "effects": [
+    "isocode",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Commercial Imperialism? Political Influence and Trade During the Cold War",
+  "authors": "Daniel Berger; William Easterly; Nathan Nunn; Shanker Satyanath",
+  "doi": "10.1257/aer.103.2.863",
+  "year": 2013,
+  "formula": "ln_COW_importsUSA ~ USinfluence + RUSinfluence + ln_per_capita_income + new_leader_dum + year_in_office + cgv_democracy + x1 + x2 + x3 + x4 + x5 | isocode + year",
+  "spec": "Table 1 Col · headline",
+  "target": "0.293",
+  "kind": "printed",
+  "source": "Table 1, column 3, US influence on log normalized imports from the US, N=4,149 (AER). https://economics.ubc.ca/wp-content/uploads/sites/38/2022/01/nathannunn-Commercial-Imperialism.pdf#page=12",
+  "notes": "",
+  "source_n": 4149,
+  "target_n": 4149,
+  "group": "AER / AEJ",
+  "slopes": 11,
+  "fe": 2,
+  "tol": 0.0005
+}

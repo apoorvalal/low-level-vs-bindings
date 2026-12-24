@@ -1,0 +1,21 @@
+{
+  "id": "cls-sw06",
+  "title": "Bargaining in the Shadow of the Law: Divorce Laws and Family Distress",
+  "doi": "10.1093/qje/121.1.267",
+  "authors": "Betsey Stevenson; Justin Wolfers",
+  "year": 2006,
+  "term": "Reform year (percent)",
+  "spec": "Table I, column (1f), year of change",
+  "formula": "100 × suicrt ~ factor(event) | st + year",
+  "n": 1683,
+  "source_n": 1683,
+  "reference": 1.5940144455818,
+  "source": "Quarterly Journal of Economics 121, Table I, first row. https://users.nber.org/~jwolfers/papers/bargaining_in_the_shadow_of_the_law.pdf",
+  "notes": "bacondecomp::divorce, women, 1964–96. The suicide rate is scaled by its unweighted mean and multiplied by 100. Include reform year, two-year exposure bins and a 19+ bin; omit pre-reform periods.",
+  "target": "1.6",
+  "kind": "printed",
+  "group": "Public supplement",
+  "slopes": 11,
+  "fe": 2,
+  "tol": 0.05
+}

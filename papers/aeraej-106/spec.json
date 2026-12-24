@@ -1,0 +1,29 @@
+{
+  "id": "aeraej-106",
+  "n": 16122,
+  "term": "post",
+  "reference": -0.0735111138661942,
+  "columns": [
+    "post",
+    "(Intercept)",
+    "post_post"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "Illegal Immigration, State Law, and Deterrence",
+  "authors": "Mark Hoekstra; Sandra Orozco-Aleman",
+  "doi": "10.1257/pol.20150100",
+  "year": 2017,
+  "formula": "citywork_ar ~ post + post_post",
+  "spec": "Table 3 · t3_c1_panelA",
+  "target": "-0.074",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-106, Table 3 · t3_c1_panelA; archived headline value.",
+  "notes": "",
+  "source_n": 16122,
+  "target_n": 16122,
+  "group": "AER / AEJ",
+  "slopes": 3,
+  "fe": 0,
+  "tol": 0.0005
+}

@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-86",
+  "n": 11196,
+  "term": "F_indmat_MCF",
+  "reference": -0.296688103807672,
+  "columns": [
+    "F_indmat_MCF"
+  ],
+  "effects": [
+    "id",
+    "cXm_annee"
+  ],
+  "weighted": false,
+  "title": "Professors in Core Science Fields Are Not Always Biased against Women: Evidence from France",
+  "authors": "Thomas Breda; Son Thierry Ly",
+  "doi": "10.1257/app.20140022",
+  "year": 2015,
+  "formula": "Dpctnote ~ F_indmat_MCF | id + cXm_annee",
+  "spec": "Table III · t3_c1",
+  "target": "-0.297",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-86, Table III · t3_c1; archived headline value.",
+  "notes": "",
+  "source_n": 11196,
+  "target_n": 11196,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

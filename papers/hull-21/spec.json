@@ -1,0 +1,21 @@
+{
+  "id": "hull-21",
+  "title": "Landmines and Spatial Development",
+  "doi": "10.3982/ECTA17951",
+  "authors": "Chiovelli et al.",
+  "year": 2025,
+  "term": "full clearance (imputation ATT)",
+  "spec": "S21-P010 · LANDMINES-T2-C5-FULL-DMSP-RAW",
+  "formula": "Lit (raw DMSP) ~ geography × year | locality + province × year on untreated rows; mean treated residual",
+  "n": 14324,
+  "source_n": 19814,
+  "reference": 0.04824995506273315,
+  "source": "Main-text Table II (accepted-draft Table 2), column 5; Hull archive S21-P010",
+  "notes": "BJS imputation on 19,814 locality-years. Regress the 14,322 untreated observations plus two contrast rows that encode the average of 5,492 treated residuals. The archive’s tight-tolerance reference is 0.0482499551; the original Stata fit was 0.0482507689. Both round to 0.048. Construction of the contrast and the geographic basis precedes timing.",
+  "target": "0.048",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 379,
+  "fe": 2,
+  "tol": 0.0005
+}

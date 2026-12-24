@@ -1,0 +1,21 @@
+{
+  "id": "hull-04",
+  "title": "Market Integration, Demand, and the Growth of Firms: Evidence from a Natural Experiment in India",
+  "doi": "10.1257/aer.20161965",
+  "authors": "Jensen and Miller",
+  "year": 2018,
+  "term": "Phone",
+  "spec": "S04-P001 · MI-T4-C1",
+  "formula": "Auditor assessment ~ Phone | firm + round",
+  "n": 1524,
+  "source_n": 1524,
+  "reference": 0.0008964973412222,
+  "source": "Table 4 column 1; Hull archive S04-P001",
+  "notes": "",
+  "target": "0.000896",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 5e-07
+}

@@ -1,0 +1,34 @@
+{
+  "id": "aeraej-390",
+  "n": 59130,
+  "term": "post92",
+  "reference": 0.432970037469049,
+  "columns": [
+    "post92",
+    "year::1990",
+    "year::1993",
+    "year::1996",
+    "year::2000",
+    "year::2003"
+  ],
+  "effects": [
+    "v_id"
+  ],
+  "weighted": false,
+  "title": "The Local Political Economy Effects of School Construction in Indonesia",
+  "authors": "Monica Martinez-Bravo",
+  "doi": "10.1257/app.20150447",
+  "year": 2017,
+  "formula": "yrsedu ~ post92 + i(year, ref = 1986) | v_id",
+  "spec": "Table 6 · t6_c1",
+  "target": "0.433",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-390, Table 6 · t6_c1; archived headline value.",
+  "notes": "",
+  "source_n": 59130,
+  "target_n": 59130,
+  "group": "AER / AEJ",
+  "slopes": 6,
+  "fe": 1,
+  "tol": 0.0005
+}

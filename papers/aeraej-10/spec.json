@@ -1,0 +1,32 @@
+{
+  "id": "aeraej-10",
+  "n": 5192,
+  "term": "post_protestant_1546",
+  "reference": 0.0523070198776177,
+  "columns": [
+    "post_protestant_1546",
+    "century_14001500",
+    "century_15001600",
+    "century_16001700"
+  ],
+  "effects": [
+    "id"
+  ],
+  "weighted": false,
+  "title": "Religion, Division of Labor, and Conflict: Anti-Semitism in Germany over 600 Years",
+  "authors": "Sascha O. Becker; Luigi Pascali",
+  "doi": "10.1257/aer.20170279",
+  "year": 2019,
+  "formula": "pogrom_small_t ~ post_protestant_1546 + century_14001500 + century_15001600 + century_16001700 | id",
+  "spec": "Table 1, column 1 · t1_c1",
+  "target": "0.052",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-10, Table 1, column 1 · t1_c1; archived headline value.",
+  "notes": "",
+  "source_n": 5192,
+  "target_n": 5192,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 1,
+  "tol": 0.0005
+}

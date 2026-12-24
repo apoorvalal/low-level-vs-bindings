@@ -1,0 +1,35 @@
+{
+  "id": "aeraej-181",
+  "n": 196164,
+  "term": "recipL",
+  "reference": 0.186316086911316,
+  "columns": [
+    "recipL",
+    "lndry",
+    "lnfull",
+    "st_dev_rf",
+    "hurricane"
+  ],
+  "effects": [
+    "id",
+    "year",
+    "year^state"
+  ],
+  "weighted": false,
+  "title": "Only One Tree from Each Seed? Environmental Effectiveness and Poverty Alleviation in Mexico's Payments for Ecosystem Services Program",
+  "authors": "Jennifer M. Alix-Garcia; Katharine R. E. Sims; Patricia Yañez-Pagans",
+  "doi": "10.1257/pol.20130139",
+  "year": 2015,
+  "formula": "mndvi ~ recipL + lndry + lnfull + st_dev_rf + hurricane | id + year + year^state",
+  "spec": "Table 4 · t4_c1",
+  "target": "0.1863160869",
+  "kind": "numeric",
+  "source": "DiD Replication Library, aeraej-181, Table 4 · t4_c1; archived headline value.",
+  "notes": "",
+  "source_n": 196164,
+  "target_n": 196164,
+  "group": "AER / AEJ",
+  "slopes": 5,
+  "fe": 3,
+  "tol": 1e-06
+}

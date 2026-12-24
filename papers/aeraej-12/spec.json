@@ -1,0 +1,31 @@
+{
+  "id": "aeraej-12",
+  "n": 2816514,
+  "term": "did",
+  "reference": 0.0384049795708861,
+  "columns": [
+    "did",
+    "post",
+    "ss"
+  ],
+  "effects": [
+    "icfes_municipality"
+  ],
+  "weighted": false,
+  "title": "Upstream and Downstream Impacts of College Merit-Based Financial Aid for Low-Income Students: Ser Pilo Paga in Colombia",
+  "authors": "Juliana Londono-Velez; Catherine Rodriguez; Fabio Sanchez",
+  "doi": "10.1257/pol.20180131",
+  "year": 2020,
+  "formula": "ai123 ~ post + ss + did | icfes_municipality",
+  "spec": "Appendix Table A6, Row 1, Column 1 · ta6_r1_c1_did",
+  "target": "0.0384",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-12, Appendix Table A6, Row 1, Column 1 · ta6_r1_c1_did; archived headline value.",
+  "notes": "The indexed sample is 2,816,513 versus 2,816,514 fitted rows. This is a coefficient comparison only.",
+  "source_n": 2816514,
+  "target_n": 2816513,
+  "group": "AER / AEJ",
+  "slopes": 3,
+  "fe": 1,
+  "tol": 5e-05
+}

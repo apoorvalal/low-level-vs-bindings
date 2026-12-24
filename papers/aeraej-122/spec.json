@@ -1,0 +1,29 @@
+{
+  "id": "aeraej-122",
+  "n": 549,
+  "term": "grant_farm_1348",
+  "reference": 0.438717155774553,
+  "columns": [
+    "grant_farm_1348",
+    "(Intercept)",
+    "royal_borough"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "How Merchant Towns Shaped Parliaments: From the Norman Conquest of England to the Great Reform Act",
+  "authors": "Charles Angelucci; Simone Meraglia; Nico Voigtländer",
+  "doi": "10.1257/aer.20200885",
+  "year": 2022,
+  "formula": "Parliament_1348 ~ grant_farm_1348 + royal_borough",
+  "spec": "Table 2 · t2_c1",
+  "target": "0.439",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-122, Table 2 · t2_c1; archived headline value.",
+  "notes": "",
+  "source_n": 549,
+  "target_n": 549,
+  "group": "AER / AEJ",
+  "slopes": 3,
+  "fe": 0,
+  "tol": 0.0005
+}

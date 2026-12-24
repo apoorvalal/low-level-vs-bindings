@@ -1,0 +1,33 @@
+{
+  "id": "aeraej-13",
+  "n": 1084,
+  "term": "pctundw13post20",
+  "reference": -0.0436986259661189,
+  "columns": [
+    "pctundw13post20",
+    "pctundw13trend",
+    "lLassets",
+    "surplus3"
+  ],
+  "effects": [
+    "RRid",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Investment Banks as Corporate Monitors in the Early Twentieth Century United States",
+  "authors": "Carola Frydman; Eric Hilt",
+  "doi": "10.1257/aer.20150143",
+  "year": 2017,
+  "formula": "q ~ pctundw13post20 + pctundw13trend + lLassets + surplus3 | RRid + year",
+  "spec": "Table 4, col. 1",
+  "target": "-0.044",
+  "kind": "printed",
+  "source": "Table 4, col. 1 (Tobin’s Q). Table transcription in the source audit, lines 72–75; model at lines 115–120.",
+  "notes": "The saved data also support a binary event study. Here the target is continuous pre-period underwriting exposure interacted with the post period.",
+  "source_n": 1084,
+  "target_n": 1084,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 2,
+  "tol": 0.0005
+}

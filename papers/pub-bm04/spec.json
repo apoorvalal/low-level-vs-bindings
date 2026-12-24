@@ -1,0 +1,21 @@
+{
+  "id": "pub-bm04",
+  "title": "Are Emily and Greg More Employable Than Lakisha and Jamal? A Field Experiment on Labor Market Discrimination",
+  "doi": "10.1257/0002828042002561",
+  "authors": "Marianne Bertrand; Sendhil Mullainathan",
+  "year": 2004,
+  "term": "White-sounding name",
+  "spec": "Table 1, all sent résumés, difference in callback rates",
+  "formula": "100 × callback ~ White-sounding name",
+  "n": 4870,
+  "reference": null,
+  "source": "Table 1, all résumés. https://www.povertyactionlab.org/sites/default/files/research-paper/3%20A%20Field%20Experiment%20on%20Labor%20Market%20Discrimination%20Sep%2004.pdf",
+  "notes": "AER::ResumeNames. A binary-treatment slope is the difference of means, in percentage points.",
+  "target": "3.20",
+  "kind": "printed",
+  "group": "Public supplement",
+  "source_n": 4870,
+  "slopes": 2,
+  "fe": 0,
+  "tol": 0.005
+}

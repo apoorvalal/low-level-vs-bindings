@@ -1,0 +1,34 @@
+{
+  "id": "aeraej-420",
+  "n": 1305,
+  "term": "eu_10_post",
+  "reference": 0.231879749344039,
+  "columns": [
+    "eu_10_post",
+    "eu_es_post",
+    "ln_rgdp",
+    "ln_def",
+    "ln_ex"
+  ],
+  "effects": [
+    "country",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Trade and Investment under Policy Uncertainty: Theory and Firm Evidence",
+  "authors": "Kyle Handley; Nuno Limao",
+  "doi": "10.1257/pol.20140068",
+  "year": 2015,
+  "formula": "ln_total_all ~ eu_10_post + eu_es_post + ln_rgdp + ln_def + ln_ex | country + year",
+  "spec": "Table 1, col. 1",
+  "target": "0.232",
+  "kind": "printed",
+  "source": "December 2014 author manuscript, Table 1, col. 1, EC10 × Post 86. https://www.econ.umd.edu/sites/www.econ.umd.edu/files/pubs/tpu_final.pdf",
+  "notes": "Country and calendar-year dummies are represented by two sets of absorbed indicators.",
+  "source_n": 1305,
+  "target_n": 1305,
+  "group": "AER / AEJ",
+  "slopes": 5,
+  "fe": 2,
+  "tol": 0.0005
+}

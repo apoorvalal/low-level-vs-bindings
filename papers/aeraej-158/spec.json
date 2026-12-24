@@ -1,0 +1,33 @@
+{
+  "id": "aeraej-158",
+  "n": 3510,
+  "term": "post1930_connected",
+  "reference": -0.123078697063942,
+  "columns": [
+    "post1930_connected",
+    "no_colonies",
+    "connected"
+  ],
+  "effects": [
+    "aid",
+    "year",
+    "duration"
+  ],
+  "weighted": false,
+  "title": "The Costs of Patronage: Evidence from the British Empire",
+  "authors": "Guo Xu",
+  "doi": "10.1257/aer.20171339",
+  "year": 2018,
+  "formula": "log_salary_governor_gbp ~ no_colonies + connected + post1930_connected | aid + year + duration",
+  "spec": "Table 4 · t4_c2_post1930_connected",
+  "target": "-0.123",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-158, Table 4 · t4_c2_post1930_connected; archived headline value.",
+  "notes": "",
+  "source_n": 3510,
+  "target_n": 3510,
+  "group": "AER / AEJ",
+  "slopes": 3,
+  "fe": 3,
+  "tol": 0.0005
+}

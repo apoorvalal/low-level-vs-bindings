@@ -1,0 +1,21 @@
+{
+  "id": "pub-ck94",
+  "title": "Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania",
+  "doi": "",
+  "authors": "David Card; Alan B. Krueger",
+  "year": 1994,
+  "term": "New Jersey",
+  "spec": "Table 4, model (i), row 1",
+  "formula": "Δ FTE employment ~ New Jersey",
+  "n": 357,
+  "reference": null,
+  "source": "AER 84, p. 780, Table 4(i). https://davidcard.berkeley.edu/papers/njmin-aer.pdf",
+  "notes": "Card’s njmin.zip, public.dat and check.sas. FTE includes managers and half of part-time workers. Both wages required unless permanently closed.",
+  "target": "2.33",
+  "kind": "printed",
+  "group": "Public supplement",
+  "source_n": 357,
+  "slopes": 2,
+  "fe": 0,
+  "tol": 0.005
+}

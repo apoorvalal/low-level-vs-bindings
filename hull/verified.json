@@ -1,0 +1,42 @@
+{
+  "aeraej-159": {
+    "published": "0.19",
+    "source": "Table 5, column 1, CGVO on log subsidized population, N=2,102 (AEJ: Applied Economics, p. 205). https://www.sdwang.org/uploads/4/4/8/5/44856715/cgvo-aejapp-published-all.pdf#page=20"
+  },
+  "aeraej-7": {
+    "published": "0.093",
+    "source": "Table 9, row 2, value-to-income DiD: securitization agents versus equity analysts, N=243 (AER, p. 2826). https://wxiong.mycpanel.princeton.edu/papers/WallStreet.pdf#page=30"
+  },
+  "aeraej-456": {
+    "published": "-1.22",
+    "source": "Table 3, panel A, column 3, family planning grant years 6–10, weighted; N=91,110 (PubMed Central author manuscript). https://pmc.ncbi.nlm.nih.gov/articles/PMC3348617/#T3"
+  },
+  "aeraej-476": {
+    "published": "0.132",
+    "source": "Table 9, column 2, receipt of a grant: first-term mayor × election year; N=1,904 (Finan’s posted February 2010 manuscript). https://berkeley-econ.github.io/ffinan-site/papers/published/Finan_Termlimits.pdf#page=45"
+  },
+  "aeraej-512": {
+    "published": "0.603",
+    "source": "Table 1, column 3, positive monetary gift on envelope output in batches 9–10, controlling for batches 5–8; N=892 (DellaVigna’s August 2021 manuscript). https://sdellavi.com/pdf/SocialPreferencesWorkAug27.pdf#page=37"
+  },
+  "aeraej-603": {
+    "published": "0.190",
+    "source": "Table 3, panel A, column 1: male respondent’s experimental income shock on total expenditure, N=898 (AEJ: Applied Economics). https://drive.google.com/file/d/18cOR1NsKbDRim3LuA1PubwT9C_7a37F6/view?usp=drive_link"
+  },
+  "aeraej-451": {
+    "published": "0.293",
+    "source": "Table 1, column 3, US influence on log normalized imports from the US, N=4,149 (AER). https://economics.ubc.ca/wp-content/uploads/sites/38/2022/01/nathannunn-Commercial-Imperialism.pdf#page=12"
+  },
+  "aeraej-544": {
+    "published": "0.025",
+    "source": "BAM training enrollment, Pell letter, N=5,154; Table 4, column 1 in Barr and Turner’s August 2016 manuscript (table numbering differs in the archive). https://people.it.tamu.edu/~abarr/Barr_Turner_Pell_8_18_2016.pdf#page=36"
+  },
+  "aeraej-114": {
+    "published": "0.091",
+    "source": "Table 3, column 1: after acquisition × acquired plant, TFPQ, all acquisitions (Syverson’s posted manuscript). Table N=1,487; archive N=999 case-group cells. Coefficient check only. https://faculty.chicagobooth.edu/-/media/faculty/chad-syverson/acquisitions.pdf#page=42"
+  },
+  "aeraej-606": {
+    "published": "-14.4",
+    "source": "Table 5, column 1, last term on total transfers per capita (1984 US dollars), legislator and state-year effects, N=8,166 (AEJ: Economic Policy, p. 20). https://www.juliashvets.com/s/AEJ-Aidt-Shvets.pdf#page=20"
+  }
+}

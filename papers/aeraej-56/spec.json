@@ -1,0 +1,31 @@
+{
+  "id": "aeraej-56",
+  "n": 456624,
+  "term": "treat",
+  "reference": 0.173164608952272,
+  "columns": [
+    "treat",
+    "count_for_2"
+  ],
+  "effects": [
+    "class_id",
+    "grant_year"
+  ],
+  "weighted": false,
+  "title": "Compulsory Licensing: Evidence from the Trading with the Enemy Act",
+  "authors": "Petra Moser; Alessandra Voena",
+  "doi": "10.1257/aer.102.1.396",
+  "year": 2012,
+  "formula": "count_usa ~ treat + count_for_2 | class_id + grant_year",
+  "spec": "Table 2 · t2_c1_headline",
+  "target": "0.173",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-56, Table 2 · t2_c1_headline; archived headline value.",
+  "notes": "The 63 exhaustive patent-year indicators sum to one. Absorbing grant year jointly with class removes the redundant direction while preserving the treatment slope.",
+  "source_n": 456624,
+  "target_n": 456624,
+  "group": "AER / AEJ",
+  "slopes": 2,
+  "fe": 2,
+  "tol": 0.0005
+}

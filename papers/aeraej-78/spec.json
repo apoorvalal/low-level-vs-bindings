@@ -1,0 +1,31 @@
+{
+  "id": "aeraej-78",
+  "n": 44689,
+  "term": "kanu_power",
+  "reference": 0.02814122355643,
+  "columns": [
+    "kanu_power",
+    "weight"
+  ],
+  "effects": [
+    "uniqid",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Trickle-Down Ethnic Politics: Drunk and Absent in the Kenya Police Force (1957-1970)",
+  "authors": "Oliver Vanden Eynde; Patrick M. Kuhn; Alexander Moradi",
+  "doi": "10.1257/pol.20160384",
+  "year": 2018,
+  "formula": "offense_dum ~ kanu_power + weight | uniqid + year",
+  "spec": "Table 2 · t2_c3",
+  "target": "0.028",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-78, Table 2 · t2_c3; archived headline value.",
+  "notes": "",
+  "source_n": 44689,
+  "target_n": 44689,
+  "group": "AER / AEJ",
+  "slopes": 2,
+  "fe": 2,
+  "tol": 0.0005
+}

@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-104",
+  "n": 9600,
+  "term": "treatment",
+  "reference": -0.0450649140394936,
+  "columns": [
+    "treatment"
+  ],
+  "effects": [
+    "countycode",
+    "year"
+  ],
+  "weighted": false,
+  "title": "There Will Be Killing: Collectivization and Death of Draft Animals",
+  "authors": "Shuo Chen; Xiaohuan Lan",
+  "doi": "10.1257/app.20160247",
+  "year": 2017,
+  "formula": "ldraft ~ treatment | countycode + year",
+  "spec": "Table 2 · t2_c1",
+  "target": "-0.045",
+  "kind": "printed",
+  "source": "Chen and Lan, October 9, 2016 manuscript, p. 30, Table 2, column (1), collectivization, log draft animals, county and year effects, N = 9,600. https://ies.keio.ac.jp/upload/18-Xiaohuan-Lan.pdf",
+  "notes": "",
+  "source_n": 9600,
+  "target_n": 9600,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

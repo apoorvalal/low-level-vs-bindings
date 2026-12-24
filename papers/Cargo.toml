@@ -1,0 +1,415 @@
+[package]
+name = "bench-rust"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+csv = "1.4"
+linfa = "0.9"
+linfa-linear = "0.9"
+ndarray = "0.16"
+rayon = "1.11"
+serde_json = "1"
+within = "0.5"
+
+[[bin]]
+name = "aeraej-5"
+path = "aeraej-5/main.rs"
+
+[[bin]]
+name = "aeraej-7"
+path = "aeraej-7/main.rs"
+
+[[bin]]
+name = "aeraej-10"
+path = "aeraej-10/main.rs"
+
+[[bin]]
+name = "aeraej-11"
+path = "aeraej-11/main.rs"
+
+[[bin]]
+name = "aeraej-12"
+path = "aeraej-12/main.rs"
+
+[[bin]]
+name = "aeraej-13"
+path = "aeraej-13/main.rs"
+
+[[bin]]
+name = "aeraej-14"
+path = "aeraej-14/main.rs"
+
+[[bin]]
+name = "aeraej-19"
+path = "aeraej-19/main.rs"
+
+[[bin]]
+name = "aeraej-31"
+path = "aeraej-31/main.rs"
+
+[[bin]]
+name = "aeraej-33"
+path = "aeraej-33/main.rs"
+
+[[bin]]
+name = "aeraej-34"
+path = "aeraej-34/main.rs"
+
+[[bin]]
+name = "aeraej-35"
+path = "aeraej-35/main.rs"
+
+[[bin]]
+name = "aeraej-36"
+path = "aeraej-36/main.rs"
+
+[[bin]]
+name = "aeraej-38"
+path = "aeraej-38/main.rs"
+
+[[bin]]
+name = "aeraej-39"
+path = "aeraej-39/main.rs"
+
+[[bin]]
+name = "aeraej-56"
+path = "aeraej-56/main.rs"
+
+[[bin]]
+name = "aeraej-57"
+path = "aeraej-57/main.rs"
+
+[[bin]]
+name = "aeraej-59"
+path = "aeraej-59/main.rs"
+
+[[bin]]
+name = "aeraej-63"
+path = "aeraej-63/main.rs"
+
+[[bin]]
+name = "aeraej-64"
+path = "aeraej-64/main.rs"
+
+[[bin]]
+name = "aeraej-74"
+path = "aeraej-74/main.rs"
+
+[[bin]]
+name = "aeraej-78"
+path = "aeraej-78/main.rs"
+
+[[bin]]
+name = "aeraej-82"
+path = "aeraej-82/main.rs"
+
+[[bin]]
+name = "aeraej-86"
+path = "aeraej-86/main.rs"
+
+[[bin]]
+name = "aeraej-87"
+path = "aeraej-87/main.rs"
+
+[[bin]]
+name = "aeraej-97"
+path = "aeraej-97/main.rs"
+
+[[bin]]
+name = "aeraej-104"
+path = "aeraej-104/main.rs"
+
+[[bin]]
+name = "aeraej-105"
+path = "aeraej-105/main.rs"
+
+[[bin]]
+name = "aeraej-106"
+path = "aeraej-106/main.rs"
+
+[[bin]]
+name = "aeraej-110"
+path = "aeraej-110/main.rs"
+
+[[bin]]
+name = "aeraej-112"
+path = "aeraej-112/main.rs"
+
+[[bin]]
+name = "aeraej-114"
+path = "aeraej-114/main.rs"
+
+[[bin]]
+name = "aeraej-120"
+path = "aeraej-120/main.rs"
+
+[[bin]]
+name = "aeraej-122"
+path = "aeraej-122/main.rs"
+
+[[bin]]
+name = "aeraej-125"
+path = "aeraej-125/main.rs"
+
+[[bin]]
+name = "aeraej-145"
+path = "aeraej-145/main.rs"
+
+[[bin]]
+name = "aeraej-147"
+path = "aeraej-147/main.rs"
+
+[[bin]]
+name = "aeraej-150"
+path = "aeraej-150/main.rs"
+
+[[bin]]
+name = "aeraej-152"
+path = "aeraej-152/main.rs"
+
+[[bin]]
+name = "aeraej-155"
+path = "aeraej-155/main.rs"
+
+[[bin]]
+name = "aeraej-158"
+path = "aeraej-158/main.rs"
+
+[[bin]]
+name = "aeraej-159"
+path = "aeraej-159/main.rs"
+
+[[bin]]
+name = "aeraej-161"
+path = "aeraej-161/main.rs"
+
+[[bin]]
+name = "aeraej-164"
+path = "aeraej-164/main.rs"
+
+[[bin]]
+name = "aeraej-166"
+path = "aeraej-166/main.rs"
+
+[[bin]]
+name = "aeraej-167"
+path = "aeraej-167/main.rs"
+
+[[bin]]
+name = "aeraej-172"
+path = "aeraej-172/main.rs"
+
+[[bin]]
+name = "aeraej-174"
+path = "aeraej-174/main.rs"
+
+[[bin]]
+name = "aeraej-181"
+path = "aeraej-181/main.rs"
+
+[[bin]]
+name = "aeraej-199"
+path = "aeraej-199/main.rs"
+
+[[bin]]
+name = "aeraej-224"
+path = "aeraej-224/main.rs"
+
+[[bin]]
+name = "aeraej-231"
+path = "aeraej-231/main.rs"
+
+[[bin]]
+name = "aeraej-243"
+path = "aeraej-243/main.rs"
+
+[[bin]]
+name = "aeraej-299"
+path = "aeraej-299/main.rs"
+
+[[bin]]
+name = "aeraej-366"
+path = "aeraej-366/main.rs"
+
+[[bin]]
+name = "aeraej-390"
+path = "aeraej-390/main.rs"
+
+[[bin]]
+name = "aeraej-392"
+path = "aeraej-392/main.rs"
+
+[[bin]]
+name = "aeraej-403"
+path = "aeraej-403/main.rs"
+
+[[bin]]
+name = "aeraej-420"
+path = "aeraej-420/main.rs"
+
+[[bin]]
+name = "aeraej-451"
+path = "aeraej-451/main.rs"
+
+[[bin]]
+name = "aeraej-455"
+path = "aeraej-455/main.rs"
+
+[[bin]]
+name = "aeraej-456"
+path = "aeraej-456/main.rs"
+
+[[bin]]
+name = "aeraej-476"
+path = "aeraej-476/main.rs"
+
+[[bin]]
+name = "aeraej-512"
+path = "aeraej-512/main.rs"
+
+[[bin]]
+name = "aeraej-514"
+path = "aeraej-514/main.rs"
+
+[[bin]]
+name = "aeraej-544"
+path = "aeraej-544/main.rs"
+
+[[bin]]
+name = "aeraej-603"
+path = "aeraej-603/main.rs"
+
+[[bin]]
+name = "aeraej-606"
+path = "aeraej-606/main.rs"
+
+[[bin]]
+name = "hull-01"
+path = "hull-01/main.rs"
+
+[[bin]]
+name = "hull-02"
+path = "hull-02/main.rs"
+
+[[bin]]
+name = "hull-03"
+path = "hull-03/main.rs"
+
+[[bin]]
+name = "hull-04"
+path = "hull-04/main.rs"
+
+[[bin]]
+name = "hull-05"
+path = "hull-05/main.rs"
+
+[[bin]]
+name = "hull-06"
+path = "hull-06/main.rs"
+
+[[bin]]
+name = "hull-07"
+path = "hull-07/main.rs"
+
+[[bin]]
+name = "hull-08"
+path = "hull-08/main.rs"
+
+[[bin]]
+name = "hull-09"
+path = "hull-09/main.rs"
+
+[[bin]]
+name = "hull-10"
+path = "hull-10/main.rs"
+
+[[bin]]
+name = "hull-12"
+path = "hull-12/main.rs"
+
+[[bin]]
+name = "hull-13"
+path = "hull-13/main.rs"
+
+[[bin]]
+name = "hull-14"
+path = "hull-14/main.rs"
+
+[[bin]]
+name = "hull-15"
+path = "hull-15/main.rs"
+
+[[bin]]
+name = "hull-16"
+path = "hull-16/main.rs"
+
+[[bin]]
+name = "hull-17"
+path = "hull-17/main.rs"
+
+[[bin]]
+name = "hull-18"
+path = "hull-18/main.rs"
+
+[[bin]]
+name = "hull-19"
+path = "hull-19/main.rs"
+
+[[bin]]
+name = "hull-21"
+path = "hull-21/main.rs"
+
+[[bin]]
+name = "hull-22"
+path = "hull-22/main.rs"
+
+[[bin]]
+name = "pub-ck94"
+path = "pub-ck94/main.rs"
+
+[[bin]]
+name = "pub-bm04"
+path = "pub-bm04/main.rs"
+
+[[bin]]
+name = "pub-mrw92"
+path = "pub-mrw92/main.rs"
+
+[[bin]]
+name = "pub-ajr01"
+path = "pub-ajr01/main.rs"
+
+[[bin]]
+name = "pub-lalonde86"
+path = "pub-lalonde86/main.rs"
+
+[[bin]]
+name = "pub-dw99"
+path = "pub-dw99/main.rs"
+
+[[bin]]
+name = "pub-dw02"
+path = "pub-dw02/main.rs"
+
+[[bin]]
+name = "cls-card93"
+path = "cls-card93/main.rs"
+
+[[bin]]
+name = "cls-mvd95"
+path = "cls-mvd95/main.rs"
+
+[[bin]]
+name = "cls-munnell90"
+path = "cls-munnell90/main.rs"
+
+[[bin]]
+name = "cls-sw06"
+path = "cls-sw06/main.rs"
+
+[[bin]]
+name = "cls-sdid21"
+path = "cls-sdid21/main.rs"

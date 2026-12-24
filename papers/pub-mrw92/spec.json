@@ -1,0 +1,21 @@
+{
+  "id": "pub-mrw92",
+  "title": "A Contribution to the Empirics of Economic Growth",
+  "doi": "10.2307/2118477",
+  "authors": "N. Gregory Mankiw; David Romer; David N. Weil",
+  "year": 1992,
+  "term": "log(I/GDP)",
+  "spec": "Table I, unrestricted non-oil sample",
+  "formula": "log(GDP85) ~ log(invest/100) + log(popgrowth/100 + 0.05)",
+  "n": 98,
+  "reference": null,
+  "source": "QJE, Table I, first column. https://eml.berkeley.edu/~dromer/papers/MRW_QJE1992.pdf",
+  "notes": "AER::GrowthDJ. GDP per working-age person; investment and population growth converted from percent.",
+  "target": "1.42",
+  "kind": "printed",
+  "group": "Public supplement",
+  "source_n": 98,
+  "slopes": 3,
+  "fe": 0,
+  "tol": 0.005
+}

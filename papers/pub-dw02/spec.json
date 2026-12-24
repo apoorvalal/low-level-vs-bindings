@@ -1,0 +1,21 @@
+{
+  "id": "pub-dw02",
+  "title": "Propensity Score-Matching Methods for Nonexperimental Causal Studies",
+  "doi": "10.1162/003465302317331982",
+  "authors": "Rajeev H. Dehejia; Sadek Wahba",
+  "year": 2002,
+  "term": "Assigned to training",
+  "spec": "Table 2, NSW row, experimental difference in means",
+  "formula": "1978 earnings ~ treatment",
+  "n": 445,
+  "reference": null,
+  "source": "Review of Economics and Statistics, Table 2 and note 8. https://users.nber.org/~rdehejia/papers/matching.pdf",
+  "notes": "causaldata::nsw_mixtape, 185 treated and 260 randomized controls with 1974 earnings available. Experimental benchmark only; this is a subset of LaLonde’s male sample.",
+  "target": "1794",
+  "kind": "printed",
+  "group": "Public supplement",
+  "source_n": 445,
+  "slopes": 2,
+  "fe": 0,
+  "tol": 0.5
+}

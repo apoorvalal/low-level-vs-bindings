@@ -1,0 +1,37 @@
+{
+  "id": "aeraej-38",
+  "n": 3465,
+  "term": "interact_post_treatment_treated",
+  "reference": -0.0953424288689779,
+  "columns": [
+    "interact_post_treatment_treated",
+    "year::2010",
+    "year::2011",
+    "year::2012",
+    "year::2013",
+    "year::2014",
+    "year::2015",
+    "year::2016",
+    "year::2017"
+  ],
+  "effects": [
+    "firm_num"
+  ],
+  "weighted": false,
+  "title": "Coase and Cap-and-Trade: Evidence on the Independence Property from the European Carbon Market",
+  "authors": "Aleksandar Zaklan",
+  "doi": "10.1257/pol.20210028",
+  "year": 2023,
+  "formula": "ln_emissions ~ post_treatment + treated + interact_post_treatment_treated + i(year) | firm_num",
+  "spec": "Table 3 · t3_c1",
+  "target": "-0.095",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-38, Table 3 · t3_c1; archived headline value.",
+  "notes": "The post indicator equals the sum of the 2013–17 year dummies. The interaction remains in the regression; the redundant main effect is omitted.",
+  "source_n": 3465,
+  "target_n": 3465,
+  "group": "AER / AEJ",
+  "slopes": 9,
+  "fe": 1,
+  "tol": 0.0005
+}

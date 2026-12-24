@@ -1,0 +1,34 @@
+{
+  "id": "aeraej-152",
+  "n": 330,
+  "term": "treat25_after",
+  "reference": -0.179503477588299,
+  "columns": [
+    "treat25_after",
+    "treat25",
+    "treat75",
+    "after",
+    "treat75_after",
+    "treatCBD_after"
+  ],
+  "effects": [
+    "grid"
+  ],
+  "weighted": true,
+  "title": "The Economics of Speed: The Electrification of the Streetcar System and the Decline of Mom-and-Pop Stores in Boston, 1885-1905",
+  "authors": "Wei You",
+  "doi": "10.1257/app.20180795",
+  "year": 2021,
+  "formula": "Sole ~ treat25 + treat75 + after + treat25_after + treat75_after + treatCBD_after | grid",
+  "spec": "Table 3 · t3_c1",
+  "target": "-0.18",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-152, Table 3 · t3_c1; archived headline value.",
+  "notes": "",
+  "source_n": 330,
+  "target_n": 330,
+  "group": "AER / AEJ",
+  "slopes": 6,
+  "fe": 1,
+  "tol": 0.005
+}

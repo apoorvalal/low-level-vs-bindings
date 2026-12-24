@@ -1,0 +1,33 @@
+{
+  "id": "aeraej-74",
+  "n": 1320,
+  "term": "treatment.m",
+  "reference": -0.3073388393435,
+  "columns": [
+    "treatment.m",
+    "treatment.v",
+    "m",
+    "v"
+  ],
+  "effects": [
+    "geo.type.pk_chr",
+    "year.qtr_chr"
+  ],
+  "weighted": false,
+  "title": "New Evidence on Information Disclosure through Restaurant Hygiene Grading",
+  "authors": "Daniel E. Ho; Zoe C. Ashwood; Cassandra Handan-Nader",
+  "doi": "10.1257/pol.20180230",
+  "year": 2019,
+  "formula": "logCount ~ treatment.m + treatment.v + m + v | geo.type.pk_chr + year.qtr_chr",
+  "spec": "Table 4 · t4_c2_m",
+  "target": "-0.31",
+  "kind": "printed",
+  "source": "Ho, Ashwood and Handan-Nader (2019), AEJ: Economic Policy 11(4), journal version, p. 419, Table 4, column (2), Foodborne × LA mandatory disclosure post-1998, JL model, 1995–99, N = 1,320. https://dho.stanford.edu/wp-content/uploads/AEJ_Published.pdf",
+  "notes": "",
+  "source_n": 1320,
+  "target_n": 1320,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 2,
+  "tol": 0.005
+}

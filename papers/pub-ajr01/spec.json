@@ -1,0 +1,21 @@
+{
+  "id": "pub-ajr01",
+  "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+  "doi": "10.1257/aer.91.5.1369",
+  "authors": "Daron Acemoglu; Simon Johnson; James A. Robinson",
+  "year": 2001,
+  "term": "Protection against expropriation",
+  "spec": "Table 2, column (2), base sample",
+  "formula": "log GDP per capita 1995 ~ average protection 1985–1995",
+  "n": 64,
+  "reference": null,
+  "source": "AER, Table 2(2). https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf",
+  "notes": "QuantEcon copy of maketable2.dta, baseco = 1. This is the descriptive OLS slope.",
+  "target": "0.52",
+  "kind": "printed",
+  "group": "Public supplement",
+  "source_n": 64,
+  "slopes": 2,
+  "fe": 0,
+  "tol": 0.005
+}

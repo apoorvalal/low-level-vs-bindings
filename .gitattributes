@@ -1,0 +1,6 @@
+# Preserve the original ledger bytes. Keep result tables diffable.
+*.csv -text diff
+# The paper-level implementations are generated from the measured sources.
+papers/*/fit_*.py linguist-generated=true
+papers/*/main.rs linguist-generated=true
+papers/*/main.cpp linguist-generated=true

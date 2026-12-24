@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-159",
+  "n": 2102,
+  "term": "cgvo",
+  "reference": 0.19417346141066982,
+  "columns": [
+    "cgvo"
+  ],
+  "effects": [
+    "v_id",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Do College Graduates Serving as Village Officials Help Rural China?",
+  "authors": "Guojun He; Shaoda Wang",
+  "doi": "10.1257/app.20160079",
+  "year": 2017,
+  "formula": "l_subsidy_rate ~ cgvo | v_id + year",
+  "spec": "Table 5, Panel A, col. 1",
+  "target": "0.19",
+  "kind": "printed",
+  "source": "Table 5, column 1, CGVO on log subsidized population, N=2,102 (AEJ: Applied Economics, p. 205). https://www.sdwang.org/uploads/4/4/8/5/44856715/cgvo-aejapp-published-all.pdf#page=20",
+  "notes": "Table sample before any treatment-reversal filters. The author Stata benchmark is 0.1941734614.",
+  "source_n": 2102,
+  "target_n": 2102,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.005
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hull-18",
+  "title": "The Rise of Fiscal Capacity: Administration and State Consolidation in the Holy Roman Empire",
+  "doi": "10.3982/ECTA20612",
+  "authors": "Cantoni et al.",
+  "year": 2024,
+  "term": "fiscal reform",
+  "spec": "S18-P012 · FISCAL-T8-C1-MARRIAGE-RULERS",
+  "formula": "Log gains in connected rulers through daughters’ marriages ~ reform | polity + year",
+  "n": 4296,
+  "source_n": 4296,
+  "reference": 0.2886901715560247,
+  "source": "Analogue of equation (4); main-text Table VIII, column (1); Hull archive S18-P012",
+  "notes": "",
+  "target": "0.289",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

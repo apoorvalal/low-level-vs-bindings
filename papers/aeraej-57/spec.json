@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-57",
+  "n": 82907,
+  "term": "dd_treatment",
+  "reference": 0.0170409006147128,
+  "columns": [
+    "dd_treatment",
+    "(Intercept)",
+    "twoplus_kids",
+    "eitc_expand"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "Giving Mom a Break: The Impact of Higher EITC Payments on Maternal Health",
+  "authors": "William N. Evans; Craig L. Garthwaite",
+  "doi": "10.1257/pol.6.2.258",
+  "year": 2014,
+  "formula": "at_work ~ twoplus_kids + eitc_expand + dd_treatment",
+  "spec": "Table 3, Simple, At work",
+  "target": "0.0170",
+  "kind": "printed",
+  "source": "Table 3, p. 271, At work, Simple (82,907 observations). https://www.kellogg.northwestern.edu/faculty/garthwaite/htm/Evans_Garthwaite_EITC.pdf",
+  "notes": "The deposited at_work indicator records employment or self-employment. Its pre-expansion treatment mean is 0.580. Labor-force participation would also count job seekers.",
+  "source_n": 82907,
+  "target_n": 82907,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 0,
+  "tol": 5e-05
+}

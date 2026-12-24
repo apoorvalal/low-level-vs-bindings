@@ -1,0 +1,21 @@
+# Only study-level results and code belong in this repository.
+/private/
+/inputs/
+/data/
+*.parquet
+*.rds
+*.RData
+*.dta
+*.zip
+*.whl
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+/target/
+**/target/
+/cpp/bench-cpp
+/.build/

@@ -1,0 +1,32 @@
+{
+  "id": "aeraej-34",
+  "n": 2260,
+  "term": "treat_2012e",
+  "reference": 1.65373206781502,
+  "columns": [
+    "treat_2012e",
+    "(Intercept)",
+    "treated",
+    "T::2",
+    "T::3",
+    "T::4"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "Stimulating the Vote: ARRA Road Spending and Vote Share",
+  "authors": "Emiliano Huet-Vaughn",
+  "doi": "10.1257/pol.20170151",
+  "year": 2019,
+  "formula": "demo_share ~ treated + treat_2012e + i(T)",
+  "spec": "Table 2 · t2_c1",
+  "target": "1.6537",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-34, Table 2 · t2_c1; archived headline value.",
+  "notes": "",
+  "source_n": 2260,
+  "target_n": 2260,
+  "group": "AER / AEJ",
+  "slopes": 6,
+  "fe": 0,
+  "tol": 5e-05
+}

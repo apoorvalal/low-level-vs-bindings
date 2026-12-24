@@ -1,0 +1,10 @@
+{
+  "aeraej-164": {
+    "published": "0.423",
+    "source": "Lehmann-Hasemeyer and Streb, AER 106(11), 2016, p. 3565, Table 2, column (2), “IPO + 4 years,” all newly granted patents, all IPOs, firm and year fixed effects. N = 5,039 (474 firms). https://madoc.bib.uni-mannheim.de/41413/1/aer.20150626.pdf"
+  },
+  "aeraej-514": {
+    "published": "-0.471",
+    "source": "Chu, Fisman, Tan and Wang, author manuscript “Hometown favoritism and the quality of government monitoring,” February 9, 2020, p. 28, Table 3, column (4), “Hometown,” log suspicious expenditures; city and year fixed effects plus auditor and city controls. N = 2,939. https://faculty.marshall.usc.edu/Yongxiang-Wang/Audit_AEJ_r1wtables.pdf"
+  }
+}

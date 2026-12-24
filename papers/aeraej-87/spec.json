@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-87",
+  "n": 820,
+  "term": "posttreat",
+  "reference": -0.0194378119153817,
+  "columns": [
+    "posttreat"
+  ],
+  "effects": [
+    "state_num",
+    "yq"
+  ],
+  "weighted": false,
+  "title": "Increasing Organ Donor Registration as a Means to Increase Transplantation: An Experiment with Actual Organ Donor Registrations",
+  "authors": "Judd B. Kessler; Alvin E. Roth",
+  "doi": "10.1257/pol.20220760",
+  "year": 2025,
+  "formula": "PercentDonor ~ treat + post + posttreat | state_num + yq",
+  "spec": "Table 3 · t3_c2",
+  "target": "-0.0194",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-87, Table 3 · t3_c2; archived headline value.",
+  "notes": "",
+  "source_n": 820,
+  "target_n": 820,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 5e-05
+}

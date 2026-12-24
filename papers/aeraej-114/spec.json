@@ -1,0 +1,32 @@
+{
+  "id": "aeraej-114",
+  "n": 999,
+  "term": "after_case_treated",
+  "reference": 0.0906568116139891,
+  "columns": [
+    "after_case_treated",
+    "after_case",
+    "treated"
+  ],
+  "effects": [
+    "case_year",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Acquisitions, Productivity, and Profitability: Evidence from the Japanese Cotton Spinning Industry",
+  "authors": "Serguey Braguinsky; Atsushi Ohyama; Tetsuji Okazaki; Chad Syverson",
+  "doi": "10.1257/aer.20140150",
+  "year": 2015,
+  "formula": "tfp_avg ~ after_case + treated + after_case_treated | case_year + year",
+  "spec": "Table 3 · t3_c1_tfp",
+  "target": "0.091",
+  "kind": "printed",
+  "source": "Table 3, column 1: after acquisition × acquired plant, TFPQ, all acquisitions (Syverson’s posted manuscript). Table N=1,487; archive N=999 case-group cells. Coefficient check only. https://faculty.chicagobooth.edu/-/media/faculty/chad-syverson/acquisitions.pdf#page=42",
+  "notes": "",
+  "source_n": 999,
+  "target_n": 1487,
+  "group": "AER / AEJ",
+  "slopes": 3,
+  "fe": 2,
+  "tol": 0.0005
+}

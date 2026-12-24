@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-145",
+  "n": 932,
+  "term": "post::1:treatmentmcd_rd2",
+  "reference": -0.0480322218146524,
+  "columns": [
+    "post::1:treatmentmcd_rd2",
+    "post"
+  ],
+  "effects": [
+    "ward_rd2"
+  ],
+  "weighted": false,
+  "title": "Public Information Is an Incentive for Politicians: Experimental Evidence from Delhi Elections",
+  "authors": "Abhijit Banerjee; Nils Enevoldsen; Rohini Pande; Michael Walton",
+  "doi": "10.1257/app.20220088",
+  "year": 2024,
+  "formula": "toilet_index ~ post + i(post, treatmentmcd_rd2, ref = 0) | ward_rd2",
+  "spec": "Table 5 · t5_c2",
+  "target": "-0.048",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-145, Table 5 · t5_c2; archived headline value.",
+  "notes": "",
+  "source_n": 932,
+  "target_n": 932,
+  "group": "AER / AEJ",
+  "slopes": 2,
+  "fe": 1,
+  "tol": 0.0005
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cls-sdid21",
+  "title": "Synthetic Difference-in-Differences",
+  "doi": "10.1257/aer.20190159",
+  "authors": "Dmitry Arkhangelsky; Susan Athey; David A. Hirshberg; Guido W. Imbens; Stefan Wager",
+  "year": 2021,
+  "term": "Proposition 99",
+  "spec": "Table 1, DID column",
+  "formula": "PacksPerCapita ~ treated | State + Year",
+  "n": 1209,
+  "source_n": 1209,
+  "reference": -27.349111083615,
+  "source": "July 2021 manuscript, Table 1, California cigarette sales. https://arxiv.org/pdf/1812.09970v4",
+  "notes": "synthdid::california_prop99, 39 states, 1970–2000. Ordinary DiD comparator, 1989–2000 treated.",
+  "target": "-27.3",
+  "kind": "printed",
+  "group": "Public supplement",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.05
+}

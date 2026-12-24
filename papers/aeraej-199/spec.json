@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-199",
+  "n": 66,
+  "term": "streat",
+  "reference": 4.37809414392334,
+  "columns": [
+    "streat",
+    "europe",
+    "can",
+    "time"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "Buffalo Hunt: International Trade and the Virtual Extinction of the North American Bison",
+  "authors": "M. Scott Taylor",
+  "doi": "10.1257/aer.101.7.3162",
+  "year": 2011,
+  "formula": "share ~ 0 + europe + can + time + streat",
+  "spec": "Table 2 · t2_c6",
+  "target": "4.378",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-199, Table 2 · t2_c6; archived headline value.",
+  "notes": "",
+  "source_n": 66,
+  "target_n": 66,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 0,
+  "tol": 0.0005
+}

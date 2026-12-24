@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-110",
+  "n": 2027,
+  "term": "t15000",
+  "reference": 2.30333451576663,
+  "columns": [
+    "t15000"
+  ],
+  "effects": [
+    "id_city_istat",
+    "year_election"
+  ],
+  "weighted": false,
+  "title": "Moderating Political Extremism: Single Round versus Runoff Elections under Plurality Rule",
+  "authors": "Massimo Bordignon; Tommaso Nannicini; Guido Tabellini",
+  "doi": "10.1257/aer.20131024",
+  "year": 2016,
+  "formula": "number_parties ~ t15000 | id_city_istat + year_election",
+  "spec": "Table 3 · t3_panelA_r2",
+  "target": "2.303",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-110, Table 3 · t3_panelA_r2; archived headline value.",
+  "notes": "",
+  "source_n": 2027,
+  "target_n": 2027,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

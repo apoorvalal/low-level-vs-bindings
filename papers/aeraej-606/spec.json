@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-606",
+  "n": 8166,
+  "term": "tllastterm",
+  "reference": -14.4452173393491,
+  "columns": [
+    "tllastterm"
+  ],
+  "effects": [
+    "nameid",
+    "styearcat"
+  ],
+  "weighted": false,
+  "title": "Distributive Politics and Electoral Incentives: Evidence from Seven US State Legislatures",
+  "authors": "Toke S. Aidt; Julia Shvets",
+  "doi": "10.1257/pol.4.3.1",
+  "year": 2012,
+  "formula": "tottransfer ~ tllastterm | nameid + styearcat",
+  "spec": "Table 5 col · headline",
+  "target": "-14.4",
+  "kind": "printed",
+  "source": "Table 5, column 1, last term on total transfers per capita (1984 US dollars), legislator and state-year effects, N=8,166 (AEJ: Economic Policy, p. 20). https://www.juliashvets.com/s/AEJ-Aidt-Shvets.pdf#page=20",
+  "notes": "",
+  "source_n": 8166,
+  "target_n": 8166,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.05
+}

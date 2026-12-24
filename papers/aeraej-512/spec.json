@@ -1,0 +1,31 @@
+{
+  "id": "aeraej-512",
+  "n": 892,
+  "term": "d_pos_gift",
+  "reference": 0.602861458195985,
+  "columns": [
+    "d_pos_gift",
+    "(Intercept)",
+    "d_neg_gift",
+    "d_knd_gift",
+    "output58mean"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "Estimating Social Preferences and Gift Exchange at Work",
+  "authors": "Stefano DellaVigna; John A. List; Ulrike Malmendier; Gautam Rao",
+  "doi": "10.1257/aer.20190920",
+  "year": 2022,
+  "formula": "output ~ d_pos_gift + d_neg_gift + d_knd_gift + output58mean",
+  "spec": "Table 1, Productivity Experiment (Experiment 1), col · headline",
+  "target": "0.603",
+  "kind": "printed",
+  "source": "Table 1, column 3, positive monetary gift on envelope output in batches 9–10, controlling for batches 5–8; N=892 (DellaVigna’s August 2021 manuscript). https://sdellavi.com/pdf/SocialPreferencesWorkAug27.pdf#page=37",
+  "notes": "",
+  "source_n": 892,
+  "target_n": 892,
+  "group": "AER / AEJ",
+  "slopes": 5,
+  "fe": 0,
+  "tol": 0.0005
+}

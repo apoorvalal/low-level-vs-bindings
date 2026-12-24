@@ -1,0 +1,21 @@
+{
+  "id": "hull-22",
+  "title": "Corruption as a Local Advantage: Evidence from the Indigenization of Nigerian Oil",
+  "doi": "10.1257/aer.20220528",
+  "authors": "Rexer",
+  "year": 2025,
+  "term": "security-force link",
+  "spec": "S22-P074 · REXER-T6-PA-SECURITY-C3-HOLD",
+  "formula": "Sabotage spills within 15 km ~ security-force link | oil field + year",
+  "n": 3183,
+  "source_n": 3183,
+  "reference": -3.523025382704511,
+  "source": "Main-text Table 6 panel A column 3; Hull archive S22-P074",
+  "notes": "",
+  "target": "-3.523",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

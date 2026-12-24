@@ -1,0 +1,15 @@
+[package]
+name = "bench-rust"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+csv = "1.4"
+linfa = "0.9"
+linfa-linear = "0.9"
+ndarray = "0.16"
+rayon = "1.11"
+serde_json = "1"
+within = "0.5"

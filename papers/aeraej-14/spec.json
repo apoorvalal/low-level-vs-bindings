@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-14",
+  "n": 20,
+  "term": "DD",
+  "reference": 0.105009477585554,
+  "columns": [
+    "DD",
+    "(Intercept)",
+    "treatment",
+    "period"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "Taxation and International Migration of Superstars: Evidence from the European Football Market",
+  "authors": "Henrik Jacobsen Kleven; Camille Landais; Emmanuel Saez",
+  "doi": "10.1257/aer.103.5.1892",
+  "year": 2013,
+  "formula": "playabr ~ treatment + period + DD",
+  "spec": "Figure A7 · DiD",
+  "target": "0.105009477586",
+  "kind": "numeric",
+  "source": "Figure A7, Greece. The web appendix (p. 45) describes a 10 percentage point estimate; the annotation is an elasticity. The benchmark uses the archived raw contrast. https://www.aeaweb.org/aer/data/aug2013/20110734_app.pdf",
+  "notes": "The archive gives a numerical figure contrast rather than a printed table cell.",
+  "source_n": 20,
+  "target_n": 20,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 0,
+  "tol": 1e-06
+}

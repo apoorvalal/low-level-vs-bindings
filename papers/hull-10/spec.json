@@ -1,0 +1,21 @@
+{
+  "id": "hull-10",
+  "title": "Leadership in Social Movements: Evidence from the “Forty-Eighters” in the Civil War",
+  "doi": "10.1257/aer.20191137",
+  "authors": "Dippel and Heblich",
+  "year": 2021,
+  "term": "Forty-Eighter presence",
+  "spec": "S10-P001 · paper_c1d607ca2b0f194bccaf989b_table4_col2",
+  "formula": "German-language newspaper ~ current presence | town + state × year",
+  "n": 5376,
+  "source_n": 5376,
+  "reference": 0.1305152855826149,
+  "source": "Equation (2); Table 4, column (2); Hull archive S10-P001",
+  "notes": "",
+  "target": "0.131",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

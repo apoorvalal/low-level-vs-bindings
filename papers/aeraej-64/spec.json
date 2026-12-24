@@ -1,0 +1,37 @@
+{
+  "id": "aeraej-64",
+  "n": 66479,
+  "term": "liveXafter_birth",
+  "reference": 0.0180647565561375,
+  "columns": [
+    "liveXafter_birth",
+    "p_age1",
+    "p_age2",
+    "p_age3",
+    "p_age4",
+    "p_age5",
+    "preg_dums1",
+    "preg_dums2",
+    "after_birth"
+  ],
+  "effects": [
+    "event_id"
+  ],
+  "weighted": false,
+  "title": "Family Formation and Crime",
+  "authors": "Maxim Massenkoff; Evan K. Rose",
+  "doi": "10.1257/app.20220751",
+  "year": 2024,
+  "formula": "binary_four_main ~ fa_over18 + fa_over21 + p_age1 + p_age2 + p_age3 + p_age4 + p_age5 + preg_dums1 + preg_dums2 + after_birth + liveXafter_birth | event_id",
+  "spec": "Table 3a · t3a_c3",
+  "target": "0.01806",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-64, Table 3a · t3a_c3; archived headline value.",
+  "notes": "",
+  "source_n": 66479,
+  "target_n": 66479,
+  "group": "AER / AEJ",
+  "slopes": 9,
+  "fe": 1,
+  "tol": 5e-06
+}

@@ -1,0 +1,42 @@
+{
+  "id": "aeraej-167",
+  "n": 1071,
+  "term": "postXhigh",
+  "reference": 0.638043613778262,
+  "columns": [
+    "postXhigh",
+    "fedu",
+    "medu",
+    "hhsizep",
+    "ln_totminc",
+    "immuniz",
+    "non_clinic93",
+    "age93_0",
+    "age93_1",
+    "age93_2",
+    "age93_3",
+    "age98_0",
+    "age98_1",
+    "age98_2"
+  ],
+  "effects": [
+    "clustnum"
+  ],
+  "weighted": false,
+  "title": "Does Abolishing User Fees Lead to Improved Health Status? Evidence from Post-Apartheid South Africa",
+  "authors": "Shinsuke Tanaka",
+  "doi": "10.1257/pol.6.3.282",
+  "year": 2014,
+  "formula": "waz ~ postXhigh + fedu + medu + hhsizep + ln_totminc + immuniz + non_clinic93 + age93_0 + age93_1 + age93_2 + age93_3 + age98_0 + age98_1 + age98_2 + age98_3 | clustnum",
+  "spec": "Table 3 · t3_c5",
+  "target": "0.638",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-167, Table 3 · t3_c5; archived headline value.",
+  "notes": "",
+  "source_n": 1071,
+  "target_n": 1071,
+  "group": "AER / AEJ",
+  "slopes": 14,
+  "fe": 1,
+  "tol": 0.0005
+}

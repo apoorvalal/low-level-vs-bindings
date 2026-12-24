@@ -1,0 +1,21 @@
+{
+  "id": "pub-lalonde86",
+  "title": "Evaluating the Econometric Evaluations of Training Programs with Experimental Data",
+  "doi": "",
+  "authors": "Robert J. LaLonde",
+  "year": 1986,
+  "term": "Assigned to training",
+  "spec": "Table 5, unadjusted male experimental comparison",
+  "formula": "1978 earnings ~ treatment",
+  "n": 722,
+  "reference": null,
+  "source": "LaLonde Table 5, reproduced by Dehejia and Wahba (1999), pp. 1055–56, Table 2A, NSW (1). https://users.nber.org/~rdehejia/papers/dehejia_wahba_jasa.pdf",
+  "notes": "Dehejia’s nsw.dta release of LaLonde’s full male sample: 297 treated, 425 randomized controls. Earnings in 1982 dollars.",
+  "target": "886",
+  "kind": "printed",
+  "group": "Public supplement",
+  "source_n": 722,
+  "slopes": 2,
+  "fe": 0,
+  "tol": 0.5
+}

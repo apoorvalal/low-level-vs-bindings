@@ -1,0 +1,35 @@
+{
+  "id": "aeraej-5",
+  "n": 3153,
+  "term": "aj_ap",
+  "reference": 0.168523618589892,
+  "columns": [
+    "aj_ap",
+    "ap",
+    "aj",
+    "period",
+    "ap_post",
+    "aj_post",
+    "aj_ap_post"
+  ],
+  "effects": [
+    "court"
+  ],
+  "weighted": false,
+  "title": "Conflict and the Persistence of Ethnic Bias",
+  "authors": "Moses Shayo; Asaf Zussman",
+  "doi": "10.1257/app.20160220",
+  "year": 2017,
+  "formula": "outcome1or2 ~ ap + aj + aj_ap + period + ap_post + aj_post + aj_ap_post | court",
+  "spec": "Table 2 · t2_all_base_aj_ap",
+  "target": "0.169",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-5, Table 2 · t2_all_base_aj_ap; archived headline value.",
+  "notes": "",
+  "source_n": 3153,
+  "target_n": 3153,
+  "group": "AER / AEJ",
+  "slopes": 7,
+  "fe": 1,
+  "tol": 0.0005
+}

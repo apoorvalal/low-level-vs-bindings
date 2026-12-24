@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-120",
+  "n": 391,
+  "term": "postwres",
+  "reference": 0.365106705758518,
+  "columns": [
+    "postwres"
+  ],
+  "effects": [
+    "stateid",
+    "year"
+  ],
+  "weighted": false,
+  "title": "The Power of Political Voice: Women's Political Representation and Crime in India",
+  "authors": "Lakshmi Iyer; Anandi Mani; Prachi Mishra; Petia Topalova",
+  "doi": "10.1257/app.4.4.165",
+  "year": 2012,
+  "formula": "lpcr_womtot ~ postwres | stateid + year",
+  "spec": "Table 3 · t3_c1",
+  "target": "0.365",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-120, Table 3 · t3_c1; archived headline value.",
+  "notes": "",
+  "source_n": 391,
+  "target_n": 391,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

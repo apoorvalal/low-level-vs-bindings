@@ -1,0 +1,21 @@
+{
+  "id": "cls-munnell90",
+  "title": "How Does Public Infrastructure Affect Regional Economic Performance?",
+  "doi": "",
+  "authors": "Alicia H. Munnell",
+  "year": 1990,
+  "term": "log public capital",
+  "spec": "Table 5, equation (3), public capital",
+  "formula": "log(gsp) ~ log(pcap) + log(pc) + log(emp) + unemp",
+  "n": 816,
+  "source_n": 816,
+  "reference": 0.155007005166591,
+  "source": "Federal Reserve Bank of Boston, Conference Series 34, p. 77, Table 5. https://www.bostonfed.org/economic/conf/conf34/conf34c.pdf",
+  "notes": "plm::Produc, 48 states over 1970–86. Pooled unrestricted regression. The archive estimate narrowly exceeds the rounding interval for the printed coefficient.",
+  "target": ".15",
+  "kind": "printed",
+  "group": "Public supplement",
+  "slopes": 5,
+  "fe": 0,
+  "tol": 0.005
+}

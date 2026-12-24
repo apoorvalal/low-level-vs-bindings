@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-36",
+  "n": 76,
+  "term": "statefip_f2:post_f1",
+  "reference": -0.0082359082771093,
+  "columns": [
+    "statefip_f2:post_f1",
+    "(Intercept)",
+    "statefip_f2",
+    "post_f1"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund",
+  "authors": "Damon Jones; Ioana Marinescu",
+  "doi": "10.1257/pol.20190299",
+  "year": 2022,
+  "formula": "employed ~ statefip_f * post_f",
+  "spec": "Appendix Table app_table_simpleDD (Washington Control) · app_simpleDD_c1",
+  "target": "-0.008",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-36, Appendix Table app_table_simpleDD (Washington Control) · app_simpleDD_c1; archived headline value.",
+  "notes": "",
+  "source_n": 76,
+  "target_n": 76,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 0,
+  "tol": 0.0005
+}

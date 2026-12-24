@@ -1,0 +1,32 @@
+{
+  "id": "aeraej-455",
+  "n": 36667,
+  "term": "divested",
+  "reference": 10.0611041114803,
+  "columns": [
+    "divested",
+    "age2",
+    "age3"
+  ],
+  "effects": [
+    "reactorid",
+    "date"
+  ],
+  "weighted": true,
+  "title": "Deregulation, Consolidation, and Efficiency: Evidence from US Nuclear Power",
+  "authors": "Lucas W. Davis; Catherine Wolfram",
+  "doi": "10.1257/app.4.4.194",
+  "year": 2012,
+  "formula": "power ~ divested + age + age2 + age3 | reactorid + date",
+  "spec": "Table 2 col · headline",
+  "target": "10.1",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-455, Table 2 col · headline; archived headline value.",
+  "notes": "Age in days is a linear combination of commissioning and observation dates. Its linear term is absorbed by reactor and date effects. Age squared and cubed remain.",
+  "source_n": 36667,
+  "target_n": 36667,
+  "group": "AER / AEJ",
+  "slopes": 3,
+  "fe": 2,
+  "tol": 0.05
+}

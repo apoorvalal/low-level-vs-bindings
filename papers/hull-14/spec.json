@@ -1,0 +1,21 @@
+{
+  "id": "hull-14",
+  "title": "Reconciliation Narratives: The Birth of a Nation after the US Civil War",
+  "doi": "10.1257/aer.20210413",
+  "authors": "Esposito et al.",
+  "year": 2023,
+  "term": "film exposure",
+  "spec": "S14-P001 · BON-T4-PA-C1",
+  "formula": "Any Navy enlistment ~ film exposure | county + month",
+  "n": 62968,
+  "source_n": 62968,
+  "reference": 0.0410527838164574,
+  "source": "Equation (1); main-text Table 4 panel A column 1; Hull archive S14-P001",
+  "notes": "",
+  "target": "0.041",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

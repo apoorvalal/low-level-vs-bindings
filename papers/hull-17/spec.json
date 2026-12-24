@@ -1,0 +1,21 @@
+{
+  "id": "hull-17",
+  "title": "Trading Nontradables: The Implications of Europe’s Job-Posting Policy",
+  "doi": "10.1093/qje/qjad032",
+  "authors": "Muñoz",
+  "year": 2024,
+  "term": "liberalization",
+  "spec": "S17-P001 · TN-F2-ANNOTATED-SCALAR",
+  "formula": "Log bilateral postings ~ liberalization | pair + origin × year + destination × year",
+  "n": 861,
+  "source_n": 861,
+  "reference": 1.812511126658458,
+  "source": "Figure II, annotation; Fig2.do lines 155–159; Hull archive S17-P001",
+  "notes": "Figure II gives a separately estimated scalar. It is not an arithmetic mean of the event-study coefficients.",
+  "target": "1.81",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 3,
+  "tol": 0.005
+}

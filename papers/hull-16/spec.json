@@ -1,0 +1,21 @@
+{
+  "id": "hull-16",
+  "title": "The Gift of a Lifetime: The Hospital, Modern Medicine, and Mortality",
+  "doi": "10.1257/aer.20230008",
+  "authors": "Hollingsworth et al.",
+  "year": 2024,
+  "term": "hospital support",
+  "spec": "S16-P008 · GIFT-F5A-POOL",
+  "formula": "Infant mortality, % of untreated mean ~ support | county + year; births as weights",
+  "n": 2100,
+  "source_n": 2100,
+  "reference": -10.0426447652124,
+  "source": "Figure 5(a), pooled infant mortality, OLS row; Hull archive S16-P008 https://raw.githubusercontent.com/hollina/duke-replication/main/analysis/output/sr_output_vary_spec.txt",
+  "notes": "The reference is the published figure’s saved source coordinate from sr_output_vary_spec.txt, not a number transcribed from the graphic. Birth-weighted percent of the untreated mean.",
+  "target": "-10.042645",
+  "kind": "numeric",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 1.0042644999999999e-05
+}

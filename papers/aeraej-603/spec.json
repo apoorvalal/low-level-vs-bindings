@@ -1,0 +1,43 @@
+{
+  "id": "aeraej-603",
+  "n": 898,
+  "term": "receive_shock_resp_150",
+  "reference": 0.190416253847963,
+  "columns": [
+    "receive_shock_resp_150",
+    "receive_shock_sp_150",
+    "week1",
+    "week2",
+    "week3",
+    "week4",
+    "week5",
+    "week6",
+    "week7",
+    "week8",
+    "week9",
+    "week10",
+    "week11",
+    "week12",
+    "week13"
+  ],
+  "effects": [
+    "id"
+  ],
+  "weighted": false,
+  "title": "Limited Insurance within the Household: Evidence from a Field Experiment in Kenya",
+  "authors": "Jonathan Robinson",
+  "doi": "10.1257/app.4.4.140",
+  "year": 2012,
+  "formula": "expend_total_you_resp ~ receive_shock_resp_150 + receive_shock_sp_150 + week1 + week2 + week3 + week4 + week5 + week6 + week7 + week8 + week9 + week10 + week11 + week12 + week13 + week14 | id",
+  "spec": "Table 3, men subsample (gender==1), total expenditures col · headline",
+  "target": "0.190",
+  "kind": "printed",
+  "source": "Table 3, panel A, column 1: male respondent’s experimental income shock on total expenditure, N=898 (AEJ: Applied Economics). https://drive.google.com/file/d/18cOR1NsKbDRim3LuA1PubwT9C_7a37F6/view?usp=drive_link",
+  "notes": "",
+  "source_n": 898,
+  "target_n": 898,
+  "group": "AER / AEJ",
+  "slopes": 15,
+  "fe": 1,
+  "tol": 0.0005
+}

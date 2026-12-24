@@ -1,0 +1,21 @@
+{
+  "id": "hull-01",
+  "title": "Curriculum and Ideology",
+  "doi": "10.1086/690951",
+  "authors": "Cantoni et al.",
+  "year": 2017,
+  "term": "new curriculum",
+  "spec": "S01-P013 · CI-T3-A01-ORIG",
+  "formula": "Central-government trust ~ new curriculum | province + entry cohort",
+  "n": 1767,
+  "source_n": 1767,
+  "reference": 0.1266941771408332,
+  "source": "Table 3, panel A, row 1 (\"Trust: central government\"), accepted-manuscript p. 46; Hull archive S01-P013",
+  "notes": "",
+  "target": "0.127",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

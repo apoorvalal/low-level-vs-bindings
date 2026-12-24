@@ -1,0 +1,35 @@
+{
+  "id": "aeraej-112",
+  "n": 2683,
+  "term": "vit",
+  "reference": -0.0290843831903583,
+  "columns": [
+    "vit",
+    "vi",
+    "viet",
+    "t",
+    "tv",
+    "vi_theater_share",
+    "hhi"
+  ],
+  "effects": [
+    "theaterid"
+  ],
+  "weighted": false,
+  "title": "Does Vertical Integration Decrease Prices? Evidence from the Paramount Antitrust Case of 1948",
+  "authors": "Ricard Gil",
+  "doi": "10.1257/pol.20120245",
+  "year": 2015,
+  "formula": "highprice ~ vi + viet + vit + t + tv + vi_theater_share + hhi | theaterid",
+  "spec": "Table 4, col 1 · t4_c1_vit",
+  "target": "-0.029",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-112, Table 4, col 1 · t4_c1_vit; archived headline value.",
+  "notes": "The target is vit, the trend interaction, rather than the level coefficient vi. The indexed sample is 2,685 versus 2,683 fitted rows. This is a coefficient comparison only.",
+  "source_n": 2683,
+  "target_n": 2685,
+  "group": "AER / AEJ",
+  "slopes": 7,
+  "fe": 1,
+  "tol": 0.0005
+}

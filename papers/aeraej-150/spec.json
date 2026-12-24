@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-150",
+  "n": 137812,
+  "term": "interaction1",
+  "reference": 0.0376985201550389,
+  "columns": [
+    "interaction1"
+  ],
+  "effects": [
+    "OBJECTID",
+    "year_factor"
+  ],
+  "weighted": false,
+  "title": "Rebel on the Canal: Disrupted Trade Access and Social Conflict in China, 1650-1911",
+  "authors": "Yiming Cao; Shuo Chen",
+  "doi": "10.1257/aer.20201283",
+  "year": 2022,
+  "formula": "ashonset_cntypop1600 ~ interaction1 | OBJECTID + year_factor",
+  "spec": "Table 3 · t3_c1",
+  "target": "0.038",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-150, Table 3 · t3_c1; archived headline value.",
+  "notes": "The indexed sample is 140,432 versus 137,812 fitted rows. This is a coefficient comparison only.",
+  "source_n": 137812,
+  "target_n": 140432,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

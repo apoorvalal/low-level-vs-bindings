@@ -1,0 +1,22 @@
+{
+  "id": "hull-09",
+  "title": "Vertical Integration, Supplier Behavior, and Quality Upgrading among Exporters",
+  "doi": "10.1086/708818",
+  "authors": "Hansman et al.",
+  "year": 2020,
+  "term": "vertical integration",
+  "spec": "S09-P007 · HHLT-T5-PC-C1-TRIPS",
+  "formula": "Log trips per fishing season ~ integration | boat + season",
+  "n": 12911,
+  "source_n": 12911,
+  "reference": 0.1902200386226758,
+  "source": "Main-text Table 5 panel C; Hull archive S09-P007",
+  "notes": "The native sample has 12,911 observations versus 12,992 in the table. This checks the coefficient, not the reported sample count.",
+  "target": "0.19",
+  "kind": "printed",
+  "target_n": 12992,
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.005
+}

@@ -1,0 +1,35 @@
+{
+  "id": "aeraej-366",
+  "n": 24696,
+  "term": "LR::1:firstson",
+  "reference": -0.0486336454849976,
+  "columns": [
+    "LR::1:firstson",
+    "agrland",
+    "LR::1",
+    "firstson::1",
+    "ceiling",
+    "pattalandcum"
+  ],
+  "effects": [
+    "hhid",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Property Rights and Gender Bias: Evidence from Land Reform in West Bengal",
+  "authors": "Sonia Bhalotra; Abhishek Chakravarty; Dilip Mookherjee; Francisco J. Pino",
+  "doi": "10.1257/app.20160262",
+  "year": 2019,
+  "formula": "boy ~ agrland + i(LR) + i(firstson) + i(LR, firstson, ref = 0) + ceiling + pattalandcum | hhid + year",
+  "spec": "Table 9 · t9_c6",
+  "target": "-0.049",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-366, Table 9 · t9_c6; archived headline value.",
+  "notes": "",
+  "source_n": 24696,
+  "target_n": 24696,
+  "group": "AER / AEJ",
+  "slopes": 6,
+  "fe": 2,
+  "tol": 0.0005
+}

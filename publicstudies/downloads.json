@@ -1,0 +1,9 @@
+{
+  "https://davidcard.berkeley.edu/data_sets/njmin.zip": "41a29aec6b489658b20030d044a2b20a5f5a04b871cde41df057afd6013ba587",
+  "https://raw.githubusercontent.com/QuantEcon/data-lectures/main/lectures/maketable2.dta": "7f0dc30d993da4aafbaf25f7705ad6cd5929ccc01ccc5e2f288d53061a60a171",
+  "https://raw.githubusercontent.com/scunning1975/mixtape/master/cps_mixtape.dta": "5cabe0546065d829f930c835526d2fc899df536ad49962eaf280cdf47177683f",
+  "https://users.nber.org/~rdehejia/data/nsw.dta": "3ee014cb0010e2e7fb990ac497f4217968733e2c9abfa4de84e83f524898c24e",
+  "https://vincentarelbundock.github.io/Rdatasets/csv/AER/GrowthDJ.csv": "3d06303f1da9959175e990eb068bf242fac0e9bc1f9daad1f5fffe96d100e796",
+  "https://vincentarelbundock.github.io/Rdatasets/csv/AER/ResumeNames.csv": "9ece4fea6e77a3fa7ed8737ced8b02250b6b768d9cd15be26360e00a4c29e1aa",
+  "https://vincentarelbundock.github.io/Rdatasets/csv/causaldata/nsw_mixtape.csv": "72efd333a4b94a2bee55149d3542021d0adde03201d010ebe971e3e863360cd6"
+}

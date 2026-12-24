@@ -1,0 +1,21 @@
+{
+  "id": "pub-dw99",
+  "title": "Causal Effects in Nonexperimental Studies: Reevaluating the Evaluation of Training Programs",
+  "doi": "10.1080/01621459.1999.10473858",
+  "authors": "Rajeev H. Dehejia; Sadek Wahba",
+  "year": 1999,
+  "term": "NSW versus CPS-1",
+  "spec": "Table 2B, CPS-1, column (3), unadjusted quasi-difference",
+  "formula": "1978 earnings ~ NSW treated + 1975 earnings",
+  "n": 16177,
+  "reference": null,
+  "source": "JASA, Table 2, panel B, CPS-1 (3), p. 1056. https://users.nber.org/~rdehejia/papers/dehejia_wahba_jasa.pdf",
+  "notes": "causaldata::nsw_mixtape and Mixtape cps_mixtape.dta. Quasi-difference with an estimated lag coefficient (table note d), with 185 treated and 15,992 nonexperimental controls. The NSW data overlap with the 1986 and 2002 studies.",
+  "target": "-78",
+  "kind": "printed",
+  "group": "Public supplement",
+  "source_n": 16177,
+  "slopes": 3,
+  "fe": 0,
+  "tol": 0.5
+}

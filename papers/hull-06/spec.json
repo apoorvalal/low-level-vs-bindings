@@ -1,0 +1,21 @@
+{
+  "id": "hull-06",
+  "title": "Railroads of the Raj: Estimating the Impact of Transportation Infrastructure",
+  "doi": "10.1257/aer.20101199",
+  "authors": "Donaldson",
+  "year": 2018,
+  "term": "railroad access",
+  "spec": "S06-P001 · RRR-T4-C1-REAL-INCOME",
+  "formula": "Log real agricultural income/acre ~ railroad access | district + year",
+  "n": 7086,
+  "source_n": 7086,
+  "reference": 0.1635571203026232,
+  "source": "Equation (16); main-text Table 4 column 1; published page 924; Hull archive S06-P001",
+  "notes": "",
+  "target": "0.164",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

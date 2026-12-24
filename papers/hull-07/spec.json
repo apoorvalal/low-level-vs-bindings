@@ -1,0 +1,21 @@
+{
+  "id": "hull-07",
+  "title": "The Arrival of Fast Internet and Employment in Africa",
+  "doi": "10.1257/aer.20161385",
+  "authors": "Hjort and Poulsen",
+  "year": 2019,
+  "term": "cable × connected",
+  "spec": "S07-P001 · FIA-T2-C1",
+  "formula": "asinh(internet speed) ~ cable × connected | location + country × year",
+  "n": 2533,
+  "source_n": 2533,
+  "reference": 0.3544581091071933,
+  "source": "Table 2 column 1; Hull archive S07-P001",
+  "notes": "The country code NA denotes Namibia. Reading the original file literally preserves all 20 of these observations in the country-by-year effects.",
+  "target": "0.354",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

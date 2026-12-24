@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-97",
+  "n": 4253,
+  "term": "EFMS_Labour",
+  "reference": -770.417051639173,
+  "columns": [
+    "EFMS_Labour"
+  ],
+  "effects": [
+    "DistrictId",
+    "Year"
+  ],
+  "weighted": false,
+  "title": "E-governance, Accountability, and Leakage in Public Programs: Experimental Evidence from a Financial Management Reform in India",
+  "authors": "Abhijit Banerjee; Esther Duflo; Clement Imbert; Santhosh Mathew; Rohini Pande",
+  "doi": "10.1257/app.20180302",
+  "year": 2020,
+  "formula": "ExpLabour ~ EFMS_Labour | DistrictId + Year",
+  "spec": "Table 8 · t8_pA_c1",
+  "target": "-770.4",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-97, Table 8 · t8_pA_c1; archived headline value.",
+  "notes": "",
+  "source_n": 4253,
+  "target_n": 4253,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.05
+}

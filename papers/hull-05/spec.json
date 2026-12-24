@@ -1,0 +1,21 @@
+{
+  "id": "hull-05",
+  "title": "Do Government Audits Reduce Corruption? Estimating the Impacts of Exposing Corrupt Politicians",
+  "doi": "10.1086/699209",
+  "authors": "Avis et al.",
+  "year": 2018,
+  "term": "daudited",
+  "spec": "S05-P001 · AUDITS-T4-C1-CRACKDOWN",
+  "formula": "Police crackdown ~ daudited | municipality + year",
+  "n": 70902,
+  "source_n": 70902,
+  "reference": 0.0013853665464598,
+  "source": "Main-text Equation (17), Table 4 column 1 (headline component); Hull archive S05-P001",
+  "notes": "",
+  "target": "0.00139",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 5e-06
+}

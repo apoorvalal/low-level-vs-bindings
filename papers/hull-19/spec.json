@@ -1,0 +1,21 @@
+{
+  "id": "hull-19",
+  "title": "The Real State: Inside the Congo’s Traffic Police Agency",
+  "doi": "10.1257/aer.20220908",
+  "authors": "Sánchez de la Sierra et al.",
+  "year": 2024,
+  "term": "itt_quota",
+  "spec": "S19-P001 · AM005-P2882-T3C-C1",
+  "formula": "num_accident ~ itt_quota | intersection + day",
+  "n": 332,
+  "source_n": 332,
+  "reference": -0.1564324204441585,
+  "source": "Table 3, panel C, column 1; Hull archive S19-P001",
+  "notes": "",
+  "target": "-0.156",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

@@ -1,0 +1,31 @@
+{
+  "id": "aeraej-63",
+  "n": 104910,
+  "term": "not_death_punishable",
+  "reference": 0.0917299821325792,
+  "columns": [
+    "not_death_punishable"
+  ],
+  "effects": [
+    "year",
+    "month",
+    "offencesubcat_cat"
+  ],
+  "weighted": false,
+  "title": "How Punishment Severity Affects Jury Verdicts: Evidence from Two Natural Experiments",
+  "authors": "Anna Bindler; Randi Hjalmarsson",
+  "doi": "10.1257/pol.20170214",
+  "year": 2018,
+  "formula": "guilty_jury_dummy ~ not_death_punishable | year + month + offencesubcat_cat",
+  "spec": "Appendix Table 3, A.i, col. 1",
+  "target": "0.0917",
+  "kind": "printed",
+  "source": "Online Appendix Table 3, panel A.i, col. 1 (no controls). https://assets.aeaweb.org/asset-server/files/6526.pdf",
+  "notes": "",
+  "source_n": 104910,
+  "target_n": 104910,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 3,
+  "tol": 5e-05
+}

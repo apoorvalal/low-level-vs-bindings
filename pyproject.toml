@@ -1,0 +1,19 @@
+[project]
+name = "low-level-vs-bindings"
+version = "0.1.0"
+description = "Point-estimate and runtime comparisons for 100 published studies"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "crabbymetrics",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "pyensmallen",
+    "pyfixest==0.60.0",
+    "scipy==1.18.1",
+    "statsmodels==0.15.0",
+    "threadpoolctl==3.8.0",
+]
+
+[tool.uv.sources]
+crabbymetrics = { git = "https://github.com/apoorvalal/crabbymetrics.git", rev = "cb3fcc0e8664cdbb6848d3998ddc4365d65740dc" }
+pyensmallen = { git = "https://github.com/apoorvalal/pyensmallen.git", rev = "b7b46817cf5d3700b88d7df7f8644d784ed2389a" }

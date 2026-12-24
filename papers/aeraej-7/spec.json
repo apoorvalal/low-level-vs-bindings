@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-7",
+  "n": 243,
+  "term": "treatment:post",
+  "reference": 0.0927341382804394,
+  "columns": [
+    "treatment:post",
+    "(Intercept)",
+    "treatment",
+    "post"
+  ],
+  "effects": [],
+  "weighted": false,
+  "title": "Wall Street and the Housing Bubble",
+  "authors": "Ing-Haw Cheng; Sahil Raina; Wei Xiong",
+  "doi": "10.1257/aer.104.9.2797",
+  "year": 2014,
+  "formula": "vti ~ treatment * post",
+  "spec": "Table 9 · t9_did_0v1",
+  "target": "0.093",
+  "kind": "printed",
+  "source": "Table 9, row 2, value-to-income DiD: securitization agents versus equity analysts, N=243 (AER, p. 2826). https://wxiong.mycpanel.princeton.edu/papers/WallStreet.pdf#page=30",
+  "notes": "",
+  "source_n": 243,
+  "target_n": 243,
+  "group": "AER / AEJ",
+  "slopes": 4,
+  "fe": 0,
+  "tol": 0.0005
+}

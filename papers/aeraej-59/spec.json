@@ -1,0 +1,35 @@
+{
+  "id": "aeraej-59",
+  "n": 1262,
+  "term": "fpsb_auction",
+  "reference": 13.0950837365562,
+  "columns": [
+    "fpsb_auction",
+    "year::2001",
+    "year::2002",
+    "year::2003",
+    "year::2004",
+    "year::2005",
+    "year::2006"
+  ],
+  "effects": [
+    "authority_code"
+  ],
+  "weighted": false,
+  "title": "Awarding Price, Contract Performance, and Bids Screening: Evidence from Procurement Auctions",
+  "authors": "Francesco Decarolis",
+  "doi": "10.1257/app.6.1.108",
+  "year": 2014,
+  "formula": "discount ~ fpsb_auction + i(year) | authority_code",
+  "spec": "Table 2 · t2a_c1",
+  "target": "13.1",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-59, Table 2 · t2a_c1; archived headline value.",
+  "notes": "",
+  "source_n": 1262,
+  "target_n": 1262,
+  "group": "AER / AEJ",
+  "slopes": 7,
+  "fe": 1,
+  "tol": 0.05
+}

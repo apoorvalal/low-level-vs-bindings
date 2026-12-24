@@ -1,0 +1,21 @@
+{
+  "id": "hull-13",
+  "title": "Ideology and Performance in Public Organizations",
+  "doi": "10.3982/ECTA20355",
+  "authors": "Spenkuch et al.",
+  "year": 2023,
+  "term": "aligned_pres",
+  "spec": "S13-P003 · IPPO-T3-C5-TRANSFER-SES",
+  "formula": "Transfer away from D.C. (SES sample) ~ aligned_pres | worker + quarter",
+  "n": 146434,
+  "source_n": 146434,
+  "reference": 4.315933321839627e-05,
+  "source": "Main-text Table III column (5); Hull archive S13-P003",
+  "notes": "The printed estimate rounds to zero. The archive provides a nonzero unrounded reference.",
+  "target": "0.0000",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 5e-05
+}

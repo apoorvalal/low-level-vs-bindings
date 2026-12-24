@@ -1,0 +1,21 @@
+{
+  "id": "hull-02",
+  "title": "Do Powerful Politicians Really Cause Corporate Downsizing?",
+  "doi": "10.1086/694204",
+  "authors": "Snyder and Welch",
+  "year": 2017,
+  "term": "shock_top1chaironly",
+  "spec": "S02-P001 · AM005-P2587-T2-CAPEX-ACTUAL",
+  "formula": "capex_scaled ~ shock_top1chaironly | firm + year",
+  "n": 168975,
+  "source_n": 168975,
+  "reference": -0.012170233907959608,
+  "source": "Main-text Table 2, Capital expenditures no-controls row, actual CCM start in year 0 column, printed p. 2229; Hull archive S02-P001",
+  "notes": "",
+  "target": "-0.0122",
+  "kind": "printed",
+  "group": "Hull",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 5e-05
+}

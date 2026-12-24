@@ -1,0 +1,33 @@
+{
+  "id": "aeraej-33",
+  "n": 31183,
+  "term": "inter1",
+  "reference": 0.839778962874486,
+  "columns": [
+    "inter1",
+    "treatment",
+    "hhsize",
+    "educ_scale",
+    "age"
+  ],
+  "effects": [
+    "year_f"
+  ],
+  "weighted": false,
+  "title": "The Impact of Insurance Provision on Household Production and Financial Decisions",
+  "authors": "Jing Cai",
+  "doi": "10.1257/pol.20130371",
+  "year": 2016,
+  "formula": "area_tob ~ policy2 + treatment + inter1 + hhsize + educ_scale + age | year_f",
+  "spec": "Table 4 · t4_c3",
+  "target": "0.840",
+  "kind": "printed",
+  "source": "Cai (2016), AEJ: Economic Policy 8(2), journal version, p. 64, Table 4, column (3), After × Insurance, tobacco area (mu), N = 31,183. https://drive.google.com/file/d/0BwEEoVDOYv11bEV2WDVRN3NkNG8/view",
+  "notes": "",
+  "source_n": 31183,
+  "target_n": 31183,
+  "group": "AER / AEJ",
+  "slopes": 5,
+  "fe": 1,
+  "tol": 0.0005
+}

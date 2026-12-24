@@ -1,0 +1,30 @@
+{
+  "id": "aeraej-105",
+  "n": 2496,
+  "term": "public_defender",
+  "reference": 0.0329725224646881,
+  "columns": [
+    "public_defender"
+  ],
+  "effects": [
+    "week_year",
+    "district"
+  ],
+  "weighted": false,
+  "title": "The Economics of Rights: Does the Right to Counsel Increase Crime?",
+  "authors": "Itai Ater; Yehonatan Givati; Oren Rigbi",
+  "doi": "10.1257/pol.20160027",
+  "year": 2017,
+  "formula": "log_crime ~ public_defender | week_year + district",
+  "spec": "Table 7 · t7_c1",
+  "target": "0.033",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-105, Table 7 · t7_c1; archived headline value.",
+  "notes": "",
+  "source_n": 2496,
+  "target_n": 2496,
+  "group": "AER / AEJ",
+  "slopes": 1,
+  "fe": 2,
+  "tol": 0.0005
+}

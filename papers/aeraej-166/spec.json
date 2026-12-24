@@ -1,0 +1,34 @@
+{
+  "id": "aeraej-166",
+  "n": 3377,
+  "term": "bypost06",
+  "reference": -2.01218728650876,
+  "columns": [
+    "bypost06",
+    "gdpg",
+    "gdpp",
+    "temperature",
+    "lightbuffer5km"
+  ],
+  "effects": [
+    "station",
+    "year"
+  ],
+  "weighted": false,
+  "title": "Water Pollution Progress at Borders: The Role of Changes in China's Political Promotion Incentives",
+  "authors": "Matthew E. Kahn; Pei Li; Daxuan Zhao",
+  "doi": "10.1257/pol.20130367",
+  "year": 2015,
+  "formula": "cod ~ bypost06 + gdpg + gdpp + temperature + lightbuffer5km | station + year",
+  "spec": "Table 3 · t3_c2",
+  "target": "-2.01",
+  "kind": "indexed",
+  "source": "DiD Replication Library, aeraej-166, Table 3 · t3_c2; archived headline value.",
+  "notes": "The indexed sample is 3,372 versus 3,377 fitted rows. This is a coefficient comparison only.",
+  "source_n": 3377,
+  "target_n": 3372,
+  "group": "AER / AEJ",
+  "slopes": 5,
+  "fe": 2,
+  "tol": 0.005
+}
